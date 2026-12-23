@@ -2,103 +2,199 @@
 
 # Repi for macOS
 
-### Your music, framed like studio vinyl & liquid glass.
+### Your music, framed like *studio vinyl* & *liquid glass*.
 
-**Spinning 180g Vinyl • Jewel Case CD • Cinema Poster Desk Clock • Millisecond Word-Synced Lyrics • MacBook Notch Dynamic Island • Real-Time 7000D & 16D Spatial Audio**
+**Spinning 180g Vinyl • Millisecond Word-Synced Lyrics • Real-Time 7000D & 16D Spatial Audio • MacBook Notch Dynamic Island • Jewel Case CD • Cinema Poster Desk Clock • All-Theme Live Desktop Wallpaper**
+
+<br />
 
 <p>
   <a href="https://repi-app.pages.dev">
     <img src="https://img.shields.io/badge/Get%20Repi%20for%20Mac-%245.99%20%2F%20%E2%82%B9499%20One--Time-FF5C5C?style=for-the-badge&logo=apple&logoColor=white" alt="Get Repi for Mac" />
   </a>
   <a href="https://repi-app.pages.dev#preview">
-    <img src="https://img.shields.io/badge/Live%20Interactive%20Preview-repi--app.pages.dev-18181B?style=for-the-badge" alt="Interactive Preview" />
+    <img src="https://img.shields.io/badge/Interactive%20Web%20Preview-repi--app.pages.dev-18181B?style=for-the-badge" alt="Interactive Preview" />
   </a>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/macOS-15%20Sequoia%2B-black?style=flat-square&logo=apple" alt="macOS 15+" />
-  <img src="https://img.shields.io/badge/Apple%20Silicon-M1%20%7C%20M2%20%7C%20M3%20%7C%20M4-black?style=flat-square" alt="Apple Silicon" />
-  <img src="https://img.shields.io/badge/Works%20With-Apple%20Music%20%C2%B7%20Spotify%20%C2%B7%20YT%20Music%20%C2%B7%20Local-1DB954?style=flat-square" alt="Supported Services" />
-  <img src="https://img.shields.io/badge/Audio%20Engine-7000D%20%26%2016D%20Spatial%20DSP-8B5CF6?style=flat-square" alt="Spatial Audio" />
+  <img src="https://img.shields.io/badge/macOS-15%20Sequoia%2B-0A0A0E?style=flat-square&logo=apple" alt="macOS 15+" />
+  <img src="https://img.shields.io/badge/Apple%20Silicon-M1%20%7C%20M2%20%7C%20M3%20%7C%20M4-0A0A0E?style=flat-square" alt="Apple Silicon" />
+  <img src="https://img.shields.io/badge/Built%20With-100%25%20Native%20Swift%20%26%20Core%20Audio-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
+  <img src="https://img.shields.io/badge/DSP-7000D%20%26%2016D%20Spatial%20Audio-8B5CF6?style=flat-square" alt="Spatial Audio" />
+  <img src="https://img.shields.io/badge/License-One--Time%20%C2%B7%20No%20Subscription-10B981?style=flat-square" alt="One-Time License" />
 </p>
 
 <br />
 
 <a href="https://repi-app.pages.dev">
-  <img src="assets/shot-11.jpg" alt="Repi Studio Vinyl, Motion Video & MacBook Notch Pill" width="100%" />
+  <img src="assets/shot-11.jpg" alt="Repi Studio Vinyl, Live Concert Video & MacBook Notch Pill" width="100%" />
+</a>
+
+<sub><i>Repi spinning 180g studio vinyl over live concert motion artwork with the MacBook Notch Dynamic Island active at the top.</i></sub>
+
+</div>
+
+---
+
+## What is Repi?
+
+**Repi** is a pure native Swift/SwiftUI music companion and real-time spatial audio studio for macOS. Instead of forcing you to switch streaming services, Repi connects live to whatever you already listen to — **Apple Music, Spotify, YouTube Music, SoundCloud, Tidal, and local FLAC/MP3/WAV files** — and transforms your Mac into an atmospheric visual & acoustic stage.
+
+- **Zero Electron bloat** — pure native macOS binary (`~2.4 MB`) with GPU-accelerated Metal rendering
+- **Smart zero-idle CPU** — pauses animations automatically when music pauses or the window is hidden
+- **Pay once, own forever** — **\$5.99 / ₹499** one-time lifetime license for up to 2 Macs, with free lifetime updates
+
+---
+
+## 🎧 Built-In 7000D & 16D Spatial Audio Engine
+
+Most music players only change how your screen looks. **Repi upgrades how every app on your Mac sounds — in real time.**
+
+Powered by **macOS 15+ native Core Audio Process Taps**, Repi intercepts system audio cleanly and runs a zero-allocation, low-latency binaural DSP engine live over **Apple Music, Spotify, YouTube Music, Chrome, and Safari** — with **zero virtual audio drivers**, no BlackHole/Loopback installs, and instant 1-click switching right from the top bar or Liquid Glass Menu Bar.
+
+<a href="https://repi-app.pages.dev#audio-engine">
+  <img src="assets/shot-15.jpg" alt="Repi Liquid Glass Menu Bar with live Off, 7000D, 16D, Hall, Bass Spatial Audio strip" width="100%" />
+</a>
+
+### Spatial Audio Presets (Works on Any Headphones)
+
+| Mode | What It Does Under the Hood | Best For |
+| :--- | :--- | :--- |
+| **🌀 16D Sphere** | **Dual-axis 3D holographic soundstage** — combines a faster 360° horizontal azimuth orbit with an independent vertical elevation & depth sweep, deep **0.85 ms** binaural Interaural Time Delay (ITD), overhead pinna air shimmer, wide mid/side stereo expansion, and lush cathedral reflections. | Late-night headphone sessions, electronic, hip-hop & cinematic tracks |
+| **🌐 7000D Orbit** | **Smooth 360° binaural head rotation** — orbits the stereo stage smoothly around your head (~9s cycle) using true ITD/ILD psychoacoustics, rear-head pinna acoustic shadowing when sound sweeps behind you, and warm stereo hall diffusion. | Immersive 8D/spatial listening without harsh panning |
+| **🏟️ Concert Hall** | **4-tap damped Schroeder reverb arena** — prime-length stereo comb diffusers with gentle mid/side stereo widening that open vocals and acoustic instruments into a live concert hall. | Live albums, acoustic sets, indie & orchestral music |
+| **🔊 Deep Bass** | **Warm sub-85 Hz punch + 7.5 kHz air EQ** — lifts sub-bass weight and vocal clarity through a warm `tanh` soft-clip limiter so tracks hit noticeably harder without ever distorting. | Everyday listening, hip-hop, pop & rock |
+| **🔇 Off** | Cleanly tears down the Core Audio Process Tap — zero background processing, zero leftover audio devices. | Studio reference / uncolored playback |
+
+---
+
+## 🎨 5 Aesthetic Themes + Interactive Controls
+
+### 1. Photorealistic Studio Vinyl (`⌘1`)
+Tilted album jacket sleeve, 180g grooved black vinyl record spinning with the track, brushed-silver tonearm tracking song progress, and a flowing cover-color backdrop (or live animated motion artwork!).
+
+<table>
+  <tr>
+    <td><img src="assets/shot-01.jpg" alt="Fullscreen Studio Vinyl Mode" /></td>
+    <td><img src="assets/shot-07.jpg" alt="Vinyl Spinning Over Motion Cover Video" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Studio Vinyl with Cover-Color Backdrop</b></td>
+    <td align="center"><b>Vinyl Spinning Over Live Motion Artwork</b></td>
+  </tr>
+</table>
+
+---
+
+### 2. Millisecond Word-Synced Lyrics Stage (`⌘2`)
+True syllable- and word-level vocal glow synced directly to the singer's voice at 60 FPS, with depth-of-field blur, animated musical interludes, automatic motion cover videos, click-to-seek on any line, per-song saved sync nudges, and **1-Click 1080×1350 Lyric Share Cards (`⇧⌘S`)**.
+
+<table>
+  <tr>
+    <td><img src="assets/shot-02.jpg" alt="60 FPS Word-Synced Lyrics Stage" /></td>
+    <td><img src="assets/shot-10.jpg" alt="Millisecond Word-Synced Lyrics over Motion Video" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>60 FPS Word-by-Word Vocal Glow</b></td>
+    <td align="center"><b>Synced Lyrics + Automatic Motion Video</b></td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="assets/shot-03.jpg" alt="Cinematic Motion Video with Adaptive Bottom-Left Transport Bar" width="100%" /></td>
+  </tr>
+</table>
+
+---
+
+### 3. Y2K Jewel Case CD (`⌘4`) & Cinema Poster Desk Clock (`⌘5`)
+Switch moods in one click between a hinged translucent acrylic CD jewel case with a **rainbow-iridescent spinning Compact Disc**, or a framed editorial **Cinema Poster & Minimal Desk Clock** with live synced lyric captions.
+
+<table>
+  <tr>
+    <td><img src="assets/shot-14.jpg" alt="Y2K Transparent Jewel Case CD Player & Expanded Dynamic Island" /></td>
+    <td><img src="assets/shot-13.jpg" alt="Cinema Poster & Ambient Desk Clock Theme" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Y2K Jewel Case CD + Expanded Notch Pill (⌘4)</b></td>
+    <td align="center"><b>Cinema Poster & Live Desk Clock (⌘5)</b></td>
+  </tr>
+</table>
+
+---
+
+## 🏝️ MacBook Notch Dynamic Island & All-Theme Live Wallpaper
+
+- **120Hz MacBook Notch Live Pill (`⇧⌘N`)**: Hugs the exact hardware geometry of your MacBook notch with mini album art on the left and live waveform bars on the right. Hover or switch tracks for a silky spring expansion with transport controls, progress scrubbing, and 1-click **Open Repi** — or toggle it off anytime.
+- **All-Theme Live Desktop Wallpaper (`⇧⌘W`)**: Pin **Vinyl**, **Word-Synced Lyrics**, **Jewel Case CD**, or **Cinema Poster Clock** directly behind your Finder desktop icons across all Spaces (100% click-through so your desktop stays effortless to use).
+
+<table>
+  <tr>
+    <td><img src="assets/shot-12.jpg" alt="Expanded Dynamic Island Notch Pill over Live Lyrics Desktop Wallpaper" /></td>
+    <td><img src="assets/shot-04.jpg" alt="Live Vinyl Desktop Wallpaper behind Finder" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Expanded Dynamic Island + Live Lyrics Wallpaper</b></td>
+    <td align="center"><b>Live Vinyl Desktop Wallpaper (⇧⌘W)</b></td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="assets/shot-05.jpg" alt="Animated Motion Video Vinyl Desktop Wallpaper" width="100%" /></td>
+  </tr>
+</table>
+
+---
+
+## 🪟 Liquid Glass Menu Bar & Apple Music Library (`⌘L`)
+
+Run Repi purely from the Menu Bar (hidden from the Dock when closed, with optional **Launch at Login**), summon or hide the full window from anywhere with **`⌘R`**, and browse your **Apple Music Playlists, Search, & Up Next Queue** without leaving Repi.
+
+<table>
+  <tr>
+    <td><img src="assets/shot-08.jpg" alt="Translucent Liquid Glass Menu Bar Control Center" /></td>
+    <td><img src="assets/shot-09.jpg" alt="Apple Music Library Playlists & Up Next Drawer" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Liquid Glass Menu Bar Control Center</b></td>
+    <td align="center"><b>Apple Music Playlists, Search & Up Next (⌘L)</b></td>
+  </tr>
+</table>
+
+---
+
+## ⌨️ Keyboard Shortcuts
+
+| Shortcut | Action |
+| :--- | :--- |
+| `⌘1` – `⌘5` | Switch themes (**Vinyl**, **Lyrics**, **Mini**, **Jewel Case CD**, **Cinema Poster Clock**) |
+| `⇧⌘W` | Toggle **All-Theme Live Desktop Wallpaper** |
+| `⇧⌘N` | Toggle **MacBook Notch Dynamic Island Pill** |
+| `⇧⌘S` | Copy **1-Click 1080×1350 Frosted-Glass Lyric Share Card** |
+| `⌘B` | Toggle **Automatic Motion Cover Video** |
+| `⌘L` | Open **Apple Music Playlists, Search & Up Next** |
+| `⌘R` | Global quick summon / hide from any app |
+| `⌃⌘F` | Native macOS Full Screen |
+
+---
+
+## 🚀 Get Repi for macOS
+
+<div align="center">
+
+**One-time payment: \$5.99 USD / ₹499 INR** — Lifetime license for up to 2 Macs • Free lifetime updates • Zero subscriptions
+
+<br />
+
+<a href="https://repi-app.pages.dev">
+  <img src="https://img.shields.io/badge/Download%20Repi%20Now-repi--app.pages.dev-FF5C5C?style=for-the-badge&logo=apple&logoColor=white" alt="Download Repi Now" />
 </a>
 
 </div>
 
 ---
 
-## Why Repi?
+## 💬 Feedback, Feature Requests & Support
 
-Repi is a **100% native Swift & SwiftUI** visual companion and real-time spatial audio studio for macOS. Instead of replacing your music library, Repi connects live to **Apple Music, Spotify, YouTube Music, SoundCloud, Tidal, and local FLAC/MP3 files** — turning every track into an atmospheric desktop experience.
-
----
-
-## Highlights
-
-### 🎧 Built-In 7000D & 16D Spatial Audio Engine (Zero Virtual Drivers)
-Powered by **macOS 15+ native Core Audio Process Taps**, Repi processes audio live from Spotify, Apple Music, YouTube Music, and Chrome with zero-latency binaural DSP:
-- **16D Sphere** — Dual-axis 3D orbital elevation + 0.85ms binaural ITD cross-delay + overhead air shimmer
-- **7000D Orbit** — Smooth 360° horizontal head-rotation soundstage with rear-head pinna shadowing
-- **Concert Hall** — Wide 4-tap Schroeder stereo reverb arena
-- **Deep Bass** — Warm sub-85Hz bass boost & crisp air shelf through a soft-clip limiter
-
-<img src="assets/shot-15.jpg" alt="Repi Liquid Glass Menu Bar with 7000D & 16D Spatial Audio and Jewel Case CD Wallpaper" width="100%" />
-
----
-
-### 🏝️ MacBook Notch Dynamic Island + All-Theme Live Desktop Wallpaper
-- **Dynamic Island Live Pill**: Hugs your MacBook's hardware notch with mini album art & live waveform bars. Hover or change tracks for a 120Hz spring expansion with playback controls & progress scrubbing (toggle off anytime with `⇧⌘N`).
-- **All-Theme Desktop Wallpaper (`⇧⌘W`)**: Pin **Vinyl**, **Word-Synced Lyrics**, **Jewel Case CD**, or **Cinema Poster Desk Clock** right behind your Finder desktop icons across Spaces.
-
-<table>
-  <tr>
-    <td><img src="assets/shot-12.jpg" alt="Expanded Dynamic Island & Live Lyrics Desktop Wallpaper" /></td>
-    <td><img src="assets/shot-13.jpg" alt="Cinema Poster & Ambient Desk Clock Live Desktop Wallpaper" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Expanded Notch Pill + Live Lyrics Wallpaper</b></td>
-    <td align="center"><b>Cinema Poster & Minimal Desk Clock (⌘5)</b></td>
-  </tr>
-  <tr>
-    <td><img src="assets/shot-14.jpg" alt="Y2K Jewel Case CD Player & Expanded Dynamic Island" /></td>
-    <td><img src="assets/shot-10.jpg" alt="Millisecond Word-Synced Lyrics + Motion Video" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Y2K Holographic Jewel Case CD (⌘4)</b></td>
-    <td align="center"><b>Millisecond Word-Synced Lyrics + Motion Video (⌘2)</b></td>
-  </tr>
-</table>
-
----
-
-## Keyboard Shortcuts
-
-| Shortcut | Action |
-| :--- | :--- |
-| `⌘1` – `⌘5` | Switch themes (**Vinyl**, **Lyrics**, **Mini**, **Jewel Case CD**, **Cinema Poster Clock**) |
-| `⇧⌘W` | Toggle **Live Desktop Wallpaper** (any theme) |
-| `⇧⌘N` | Toggle **MacBook Notch Dynamic Island Pill** |
-| `⇧⌘S` | Export **1-Click 1080×1350 Lyric Share Card** to clipboard |
-| `⌘B` | Toggle **Automatic Motion Cover Video** |
-| `⌘L` | Open **Apple Music Playlists, Search & Up Next** drawer |
-| `⌘R` | Global quick summon / hide from any app |
-| `⌃⌘F` | Native macOS Full Screen |
-
----
-
-## Download & Pricing
-
-Repi is available exclusively at **[repi-app.pages.dev](https://repi-app.pages.dev)** for a **one-time payment of \$5.99 / ₹499** (lifetime license for up to 2 Macs, free updates forever — no monthly subscription).
-
-> **Note:** This repository is the public showcase, changelog, and issue tracker for Repi. Repi is closed-source commercial software.
-
-## Feedback & Support
-
-- **Website:** [https://repi-app.pages.dev](https://repi-app.pages.dev)
+- **Official Website & Live Preview:** [https://repi-app.pages.dev](https://repi-app.pages.dev)
 - **Feature Requests & Bug Reports:** Open an [Issue](../../issues) right here on GitHub
 - **Direct Support:** `bhartiaditya0369@gmail.com`
+
+> **Note:** This repository is the public showcase, documentation, and issue tracker for Repi. Repi is closed-source commercial software.
