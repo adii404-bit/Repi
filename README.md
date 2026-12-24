@@ -125,6 +125,30 @@ Switch moods in one click between a hinged translucent acrylic CD jewel case wit
 
 ---
 
+### 4. 3D Kinetic Word Stage (`⌘6`) & Constellation Star-Map + Neon Edge Lights (`⌘7`)
+Turn your Mac into a hypnotic lyric cinema — choose **120Hz 3D Kinetic Word Stage (`⌘6`)** with fly-through glowing typography & floating stardust, or **Constellation Stage (`⌘7`)** where every sung word connects into a living star-map on pitch-black OLED void, framed by **5-Mode Multi-Color Neon Edge Lights (`⇧⌘E`)** hugging your MacBook notch in Live Desktop Wallpaper mode.
+
+<table>
+  <tr>
+    <td><img src="assets/shot-18.jpg" alt="120Hz 3D Kinetic Word Stage with Stardust Streaks" /></td>
+    <td><img src="assets/shot-19.jpg" alt="3D Kinetic Word Stage Live Desktop Wallpaper" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>3D Kinetic Word Stage + Stardust Streaks (⌘6)</b></td>
+    <td align="center"><b>3D Kinetic Live Desktop Wallpaper (⇧⌘W)</b></td>
+  </tr>
+  <tr>
+    <td><img src="assets/shot-17.jpg" alt="Constellation Star-Map Wallpaper with Multi-Color Moving Neon Edge Lights around MacBook Notch" /></td>
+    <td><img src="assets/shot-16.jpg" alt="Constellation Star-Map Synced Lyrics on Pure Black Void" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Constellation Wallpaper + Moving Neon Edge Lights (⇧⌘E)</b></td>
+    <td align="center"><b>Constellation Star-Map Synced Lyrics (⌘7)</b></td>
+  </tr>
+</table>
+
+---
+
 ## 🏝️ MacBook Notch Dynamic Island & All-Theme Live Wallpaper
 
 - **120Hz MacBook Notch Live Pill (`⇧⌘N`)**: Hugs the exact hardware geometry of your MacBook notch with mini album art on the left and live waveform bars on the right. Hover or switch tracks for a silky spring expansion with transport controls, progress scrubbing, and 1-click **Open Repi** — or toggle it off anytime.
