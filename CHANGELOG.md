@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.3.2 — 2026-12-25
+- **Rainy Window (`⌘8`) — Matte & Dark Glass Modes**: Midnight rainfall on wet window glass with 120Hz big glowing floating lyrics, resting condensation droplets, bokeh lights, and a 1-click **Matte / Dark Glass** finish switcher (persisted across app & live wallpaper modes).
+- **Retro Amp Deck (`⌘9`)**: Full-screen classic 90s Platinum deck featuring a pixelated CRT artwork monitor, working mechanical transport buttons, spinning pixel-art silver CD, interactive 10-band EQ + live spectrum visualizer, Spatial Audio DSP buttons, and a full-scrollable Playlist / Synced Lyrics window.
+- **Pixel Lo-Fi (`⌘0`) — Blue & Pink Modes**: Cozy retro pixel-art stage with switchable **Night Blue** (animated starry cityscape) & **Sunset Pink** (pastel mountains) modes, true stepped bitmap pixel `"Repi"` header & glowing word-synced pixel lyrics, 20-block seekable progress bar, and a full-scrollable live Playlist / Lyrics card.
+- **Smart Playlist & Lyrics Switching + Deterministic Playback Order**: Both Retro Amp and Pixel Lo-Fi automatically show your full scrollable Apple Music / Local playlist songs (locking exact sequential track order when you pick a song) and switch cleanly to full scrollable synced lyrics for Spotify & YouTube Music.
+- **Redesigned Liquid Glass Control Center Menu Bar**: Consolidated 24 loose buttons into a clean Apple Control Center grid (unified 10-theme & 5-source Liquid Glass dropdowns, 4 matching Wallpaper / Lights / Video / Notch glass tiles, and a crisp single-row utility footer) with zero features removed.
+
 ## v1.3.1 — 2026-12-24
 - **3D Kinetic Word Stage (`⌘6`)**: 120Hz continuous 3D fly-through synced lyrics with glowing stardust bokeh, radial warp light-streaks, softly blurred live motion video/artwork backdrop, and a clean intro/pause cover stage.
 - **Constellation Stage (`⌘7`)**: Pitch-black deep-space star-map lyric stage where every sung word blooms as a 4-point star (`✦`) connected by animated drawing constellation lines.

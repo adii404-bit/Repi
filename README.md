@@ -4,7 +4,7 @@
 
 ### Your music, framed like *studio vinyl* & *liquid glass*.
 
-**3D Kinetic Word Stage • Constellation Star-Map Lyrics • Spinning 180g Vinyl • Millisecond Word-Synced Lyrics • Real-Time 7000D & 16D Spatial Audio • MacBook Notch Dynamic Island • Jewel Case CD • Cinema Poster Desk Clock • All-Theme Live Desktop Wallpaper + Moving Neon Edge Lights**
+**10 Native Studio Themes • Rainy Window (Matte & Dark Glass) • Retro Amp Deck • Pixel Lo-Fi (Blue & Pink) • 3D Kinetic Word Stage • Constellation Star-Map • Spinning 180g Vinyl • Millisecond Word-Synced Lyrics • Real-Time 7000D & 16D Spatial Audio • MacBook Notch Dynamic Island • All-Theme Live Desktop Wallpaper + Moving Neon Edge Lights**
 
 <br />
 
@@ -69,10 +69,10 @@ Powered by **macOS 15+ native Core Audio Process Taps**, Repi intercepts system 
 
 ---
 
-## 🎨 7 Aesthetic Themes + Interactive Controls
+## 🎨 10 Studio Themes + Interactive Controls
 
-> **Stop paying separately for every viral Mac music theme.** Repi packs all 7 themes into one lightweight `2.6 MB` native SwiftUI app:
-> **Studio Vinyl (`⌘1`)** • **Word-Synced Lyrics (`⌘2`)** • **Mini Liquid Glass (`⌘3`)** • **Jewel Case CD (`⌘4`)** • **Cinema Poster Clock (`⌘5`)** • **3D Kinetic Word Stage (`⌘6`)** • **Constellation Star-Map (`⌘7`)** — plus **5-Mode Multi-Color Neon Edge Lights (`⇧⌘E`)** across every live desktop wallpaper!
+> **Stop paying separately for every viral Mac music theme.** Repi packs all **10 themes** into one lightweight `3.0 MB` native SwiftUI app:
+> **Studio Vinyl (`⌘1`)** • **Word-Synced Lyrics (`⌘2`)** • **Mini Liquid Glass (`⌘3`)** • **Jewel Case CD (`⌘4`)** • **Cinema Poster Clock (`⌘5`)** • **3D Kinetic Word Stage (`⌘6`)** • **Constellation Star-Map (`⌘7`)** • **Rainy Window — Matte & Dark Glass (`⌘8`)** • **Retro Amp Deck (`⌘9`)** • **Pixel Lo-Fi — Blue & Pink (`⌘0`)** — plus **5-Mode Multi-Color Neon Edge Lights (`⇧⌘E`)** across every live desktop wallpaper!
 
 ### 1. Photorealistic Studio Vinyl (`⌘1`)
 Tilted album jacket sleeve, 180g grooved black vinyl record spinning with the track, brushed-silver tonearm tracking song progress, and a flowing cover-color backdrop (or live animated motion artwork!).
@@ -149,6 +149,13 @@ Turn your Mac into a hypnotic lyric cinema — choose **120Hz 3D Kinetic Word St
 
 ---
 
+### 5. Rainy Window (`⌘8`), Retro Amp Deck (`⌘9`) & Pixel Lo-Fi (`⌘0`)
+- **Rainy Window (`⌘8`)**: Switch seamlessly between **Matte** frosted glass and **Dark Glass** glossy midnight windowpane, complete with brisk falling rain streaks, resting glass condensation beads, bokeh lights, and big 120Hz glowing floating lyrics.
+- **Retro Amp Deck (`⌘9`)**: Full-screen classic 90s Platinum hardware deck with pixelated CRT cover monitor, spinning pixel silver CD, draggable 10-band EQ + live spectrum analyzer, Spatial Audio DSP buttons, and a full-scrollable Playlist / Synced Lyrics monitor.
+- **Pixel Lo-Fi (`⌘0`)**: Switchable **Night Blue** (animated starry harbor cityscape) & **Sunset Pink** (pastel mountain lake) modes inside one theme, with stepped bitmap pixel typography, glowing word-synced pixel lyrics, 20-block seek bar, and full-scrollable live Playlist / Lyrics card.
+
+---
+
 ## 🏝️ MacBook Notch Dynamic Island & All-Theme Live Wallpaper
 
 - **120Hz MacBook Notch Live Pill (`⇧⌘N`)**: Hugs the exact hardware geometry of your MacBook notch with mini album art on the left and live waveform bars on the right. Hover or switch tracks for a silky spring expansion with transport controls, progress scrubbing, and 1-click **Open Repi** — or toggle it off anytime.
@@ -191,7 +198,7 @@ Run Repi purely from the Menu Bar (hidden from the Dock when closed, with option
 
 | Shortcut | Action |
 | :--- | :--- |
-| `⌘1` – `⌘7` | Switch themes (**Vinyl**, **Lyrics**, **Mini**, **Jewel Case CD**, **Cinema Poster Clock**, **3D Kinetic**, **Constellation**) |
+| `⌘1` – `⌘0` | Switch all 10 themes (**Vinyl**, **Lyrics**, **Mini**, **Jewel Case CD**, **Cinema Poster Clock**, **3D Kinetic**, **Constellation**, **Rainy Window**, **Retro Amp**, **Pixel Lo-Fi**) |
 | `⇧⌘E` | Toggle **Multi-Mode Moving Neon Edge Lights** (5 behaviors · 6 color palettes) |
 | `⇧⌘W` | Toggle **All-Theme Live Desktop Wallpaper** |
 | `⇧⌘N` | Toggle **MacBook Notch Dynamic Island Pill** |
