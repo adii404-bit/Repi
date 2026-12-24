@@ -150,9 +150,36 @@ Turn your Mac into a hypnotic lyric cinema — choose **120Hz 3D Kinetic Word St
 ---
 
 ### 5. Rainy Window (`⌘8`), Retro Amp Deck (`⌘9`) & Pixel Lo-Fi (`⌘0`)
-- **Rainy Window (`⌘8`)**: Switch seamlessly between **Matte** frosted glass and **Dark Glass** glossy midnight windowpane, complete with brisk falling rain streaks, resting glass condensation beads, bokeh lights, and big 120Hz glowing floating lyrics.
+- **Rainy Window (`⌘8`)**: Switch seamlessly between **Matte** frosted glass and **Dark Glass** glossy midnight windowpane, complete with brisk falling rain streaks, resting glass condensation beads, bokeh lights, live video support, and big 120Hz glowing floating lyrics.
 - **Retro Amp Deck (`⌘9`)**: Full-screen classic 90s Platinum hardware deck with pixelated CRT cover monitor, spinning pixel silver CD, draggable 10-band EQ + live spectrum analyzer, Spatial Audio DSP buttons, and a full-scrollable Playlist / Synced Lyrics monitor.
 - **Pixel Lo-Fi (`⌘0`)**: Switchable **Night Blue** (animated starry harbor cityscape) & **Sunset Pink** (pastel mountain lake) modes inside one theme, with stepped bitmap pixel typography, glowing word-synced pixel lyrics, 20-block seek bar, and full-scrollable live Playlist / Lyrics card.
+
+<table>
+  <tr>
+    <td><img src="assets/shot-24.jpg" alt="Rainy Window Dark Glass Mode with Big Glowing Lyrics" /></td>
+    <td><img src="assets/shot-22.jpg" alt="Rainy Window Matte Frosted Glass Mode" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Rainy Window — Dark Glass Mode (⌘8)</b></td>
+    <td align="center"><b>Rainy Window — Matte Frosted Glass Mode (⌘8)</b></td>
+  </tr>
+  <tr>
+    <td><img src="assets/shot-25.jpg" alt="Rainy Window Dark Glass Over Live Motion Video" /></td>
+    <td><img src="assets/shot-23.jpg" alt="Retro Amp Deck with 10-Band EQ, Silver CD & Live Synced Lyrics" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Rainy Window Over Live Motion Video (⌘8)</b></td>
+    <td align="center"><b>Retro Amp Deck — Platinum Chassis, EQ &amp; Live Lyrics (⌘9)</b></td>
+  </tr>
+  <tr>
+    <td><img src="assets/shot-21.jpg" alt="Pixel Lo-Fi Blue Starry Night Cityscape Mode" /></td>
+    <td><img src="assets/shot-20.jpg" alt="Pixel Lo-Fi Pink Pastel Sunset Mountains Mode" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Pixel Lo-Fi — Night Blue Cityscape (⌘0)</b></td>
+    <td align="center"><b>Pixel Lo-Fi — Sunset Pink Mountains (⌘0)</b></td>
+  </tr>
+</table>
 
 ---
 
