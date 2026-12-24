@@ -4,7 +4,7 @@
 
 ### Your music, framed like *studio vinyl* & *liquid glass*.
 
-**Spinning 180g Vinyl • Millisecond Word-Synced Lyrics • Real-Time 7000D & 16D Spatial Audio • MacBook Notch Dynamic Island • Jewel Case CD • Cinema Poster Desk Clock • All-Theme Live Desktop Wallpaper**
+**3D Kinetic Word Stage • Constellation Star-Map Lyrics • Spinning 180g Vinyl • Millisecond Word-Synced Lyrics • Real-Time 7000D & 16D Spatial Audio • MacBook Notch Dynamic Island • Jewel Case CD • Cinema Poster Desk Clock • All-Theme Live Desktop Wallpaper + Moving Neon Edge Lights**
 
 <br />
 
@@ -69,7 +69,10 @@ Powered by **macOS 15+ native Core Audio Process Taps**, Repi intercepts system 
 
 ---
 
-## 🎨 5 Aesthetic Themes + Interactive Controls
+## 🎨 7 Aesthetic Themes + Interactive Controls
+
+> **Stop paying separately for every viral Mac music theme.** Repi packs all 7 themes into one lightweight `2.6 MB` native SwiftUI app:
+> **Studio Vinyl (`⌘1`)** • **Word-Synced Lyrics (`⌘2`)** • **Mini Liquid Glass (`⌘3`)** • **Jewel Case CD (`⌘4`)** • **Cinema Poster Clock (`⌘5`)** • **3D Kinetic Word Stage (`⌘6`)** • **Constellation Star-Map (`⌘7`)** — plus **5-Mode Multi-Color Neon Edge Lights (`⇧⌘E`)** across every live desktop wallpaper!
 
 ### 1. Photorealistic Studio Vinyl (`⌘1`)
 Tilted album jacket sleeve, 180g grooved black vinyl record spinning with the track, brushed-silver tonearm tracking song progress, and a flowing cover-color backdrop (or live animated motion artwork!).
@@ -164,7 +167,8 @@ Run Repi purely from the Menu Bar (hidden from the Dock when closed, with option
 
 | Shortcut | Action |
 | :--- | :--- |
-| `⌘1` – `⌘5` | Switch themes (**Vinyl**, **Lyrics**, **Mini**, **Jewel Case CD**, **Cinema Poster Clock**) |
+| `⌘1` – `⌘7` | Switch themes (**Vinyl**, **Lyrics**, **Mini**, **Jewel Case CD**, **Cinema Poster Clock**, **3D Kinetic**, **Constellation**) |
+| `⇧⌘E` | Toggle **Multi-Mode Moving Neon Edge Lights** (5 behaviors · 6 color palettes) |
 | `⇧⌘W` | Toggle **All-Theme Live Desktop Wallpaper** |
 | `⇧⌘N` | Toggle **MacBook Notch Dynamic Island Pill** |
 | `⇧⌘S` | Copy **1-Click 1080×1350 Frosted-Glass Lyric Share Card** |
