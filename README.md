@@ -4,7 +4,7 @@
 
 ### Your music, framed like *studio vinyl* & *liquid glass*.
 
-**10 Native Studio Themes • Rainy Window (Matte & Dark Glass) • Retro Amp Deck • Pixel Lo-Fi (Blue & Pink) • 3D Kinetic Word Stage • Constellation Star-Map • Spinning 180g Vinyl • Millisecond Word-Synced Lyrics • Real-Time 7000D & 16D Spatial Audio • MacBook Notch Dynamic Island • All-Theme Live Desktop Wallpaper + Moving Neon Edge Lights**
+**11 Native Studio Themes & 32+ Visual Stages • Horizon Studio (22 Worlds: Horizon, Pixel Scenes, Art & Minimal) • macOS Liquid Glass Window Mode • Rainy Window (Matte & Dark Glass) • Retro Amp Deck • Pixel Lo-Fi (Blue & Pink) • 3D Kinetic Word Stage • Constellation Star-Map • Spinning 180g Vinyl • Millisecond Word-Synced Lyrics • Real-Time 7000D & 16D Spatial Audio • MacBook Notch Dynamic Island • All-Theme Live Desktop Wallpaper + Moving Neon Edge Lights**
 
 <br />
 
@@ -69,10 +69,78 @@ Powered by **macOS 15+ native Core Audio Process Taps**, Repi intercepts system 
 
 ---
 
-## 🎨 10 Studio Themes + Interactive Controls
+## 🎨 11 Studio Themes (32+ Visual Stages) + Interactive Controls
 
-> **Stop paying separately for every viral Mac music theme.** Repi packs all **10 themes** into one lightweight `3.0 MB` native SwiftUI app:
-> **Studio Vinyl (`⌘1`)** • **Word-Synced Lyrics (`⌘2`)** • **Mini Liquid Glass (`⌘3`)** • **Jewel Case CD (`⌘4`)** • **Cinema Poster Clock (`⌘5`)** • **3D Kinetic Word Stage (`⌘6`)** • **Constellation Star-Map (`⌘7`)** • **Rainy Window — Matte & Dark Glass (`⌘8`)** • **Retro Amp Deck (`⌘9`)** • **Pixel Lo-Fi — Blue & Pink (`⌘0`)** — plus **5-Mode Multi-Color Neon Edge Lights (`⇧⌘E`)** across every live desktop wallpaper!
+> **Stop paying separately for every viral Mac music theme.** Repi packs **11 studio themes & 32+ visual stages** into one lightweight `~3.2 MB` native SwiftUI app:
+> **Horizon Studio — 22 Worlds (`⇧⌘H`)** • **Liquid Glass Window Mode (`⇧⌘G`)** • **Studio Vinyl (`⌘1`)** • **Word-Synced Lyrics (`⌘2`)** • **Mini Liquid Glass (`⌘3`)** • **Jewel Case CD (`⌘4`)** • **Cinema Poster Clock (`⌘5`)** • **3D Kinetic Word Stage (`⌘6`)** • **Constellation Star-Map (`⌘7`)** • **Rainy Window — Matte & Dark Glass (`⌘8`)** • **Retro Amp Deck (`⌘9`)** • **Pixel Lo-Fi — Blue & Pink (`⌘0`)** — plus **5-Mode Multi-Color Neon Edge Lights (`⇧⌘E`)** across every live desktop wallpaper!
+
+### 0. NEW — Horizon Studio: 22 Interactive Worlds (`⇧⌘H`) & Clean Full Screen
+Four curated collections inside one studio stage — switch worlds silently in Full Screen with **`⌘]` / `⌘[`**, jump categories with **`⌥⌘1`–`4`**, right-click anywhere, or glide to the top-right hot corner:
+- **Horizon (6 Nocturnal Worlds):** *Aurora, Desert, Woods, City, Snow, Ocean*
+- **Pixel Scenes (6 Animated Pixel-Art Worlds):** *Sakura, Autumn, Sunset, Rain City, Cosmos, Cabin* with retro cream lyric card
+- **Art (5 Gallery Art Worlds):** *Paper, Bauhaus, Synthwave, Mesh, Sumi* with adaptive light/dark ink lyrics & glass transport pill
+- **Minimal (5 Centered Minimal Worlds):** *Terracotta, Sky, Sage, Obsidian, Cream* with dead-center lyrics & interactive hairline scrub bar
+
+<table>
+  <tr>
+    <td><img src="assets/shot-26.jpg" alt="Horizon Studio Art — Synthwave Grid & Sliced Sunset" /></td>
+    <td><img src="assets/shot-27.jpg" alt="Horizon Studio Art — Layered Paper Waves" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Art · Synthwave — Neon Grid &amp; Sunset (⇧⌘H)</b></td>
+    <td align="center"><b>Art · Paper — Sculpted Pastel Waves (⇧⌘H)</b></td>
+  </tr>
+  <tr>
+    <td><img src="assets/shot-28.jpg" alt="Horizon Studio Art — Geometric Bauhaus Gallery" /></td>
+    <td><img src="assets/shot-29.jpg" alt="Horizon Studio Art — GPU Flowing Color Mesh" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Art · Bauhaus — Cream Paper &amp; Dark Ink (⇧⌘H)</b></td>
+    <td align="center"><b>Art · Mesh — Live GPU Color Mesh (⇧⌘H)</b></td>
+  </tr>
+  <tr>
+    <td><img src="assets/shot-30.jpg" alt="Horizon Studio Art — Sumi-e Ink Wash Mountains" /></td>
+    <td><img src="assets/shot-31.jpg" alt="Horizon Studio Pixel Scenes — Sakura Blossom Valley" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Art · Sumi — Washi Paper &amp; Ink Wash (⇧⌘H)</b></td>
+    <td align="center"><b>Pixel Scenes · Sakura — Cherry Blossom Valley</b></td>
+  </tr>
+  <tr>
+    <td><img src="assets/shot-32.jpg" alt="Horizon Studio Pixel Scenes — Golden Autumn Lake" /></td>
+    <td><img src="assets/shot-33.jpg" alt="Horizon Studio Pixel Scenes — Tropical Palm Sunset" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Pixel Scenes · Autumn — Shimmering Maple Lake</b></td>
+    <td align="center"><b>Pixel Scenes · Sunset — Tropical Palms &amp; Ocean</b></td>
+  </tr>
+  <tr>
+    <td><img src="assets/shot-34.jpg" alt="Horizon Studio Pixel Scenes — Snowy Midnight Cabin" /></td>
+    <td><img src="assets/shot-35.jpg" alt="Horizon Studio Minimal — Warm Terracotta Dome" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Pixel Scenes · Cabin — Snowy Midnight Cabin</b></td>
+    <td align="center"><b>Minimal · Terracotta — Centered Lyric &amp; Dome</b></td>
+  </tr>
+  <tr>
+    <td><img src="assets/shot-36.jpg" alt="Horizon Studio Minimal — Powder Sky Disc" /></td>
+    <td><img src="assets/shot-37.jpg" alt="Horizon Studio Minimal — Botanical Sage Arch" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Minimal · Sky — Powder Blue Center Disc</b></td>
+    <td align="center"><b>Minimal · Sage — Architectural Rounded Arch</b></td>
+  </tr>
+  <tr>
+    <td><img src="assets/shot-38.jpg" alt="Horizon Studio Minimal — Single-Line Obsidian" /></td>
+    <td><img src="assets/shot-39.jpg" alt="Horizon Studio Minimal — Quiet Room Cream" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Minimal · Obsidian — Single-Line Minimalism</b></td>
+    <td align="center"><b>Minimal · Cream — Gallery Ivory &amp; Vermilion Dot</b></td>
+  </tr>
+</table>
+
+---
 
 ### 1. Photorealistic Studio Vinyl (`⌘1`)
 Tilted album jacket sleeve, 180g grooved black vinyl record spinning with the track, brushed-silver tonearm tracking song progress, and a flowing cover-color backdrop (or live animated motion artwork!).
@@ -225,7 +293,9 @@ Run Repi purely from the Menu Bar (hidden from the Dock when closed, with option
 
 | Shortcut | Action |
 | :--- | :--- |
-| `⌘1` – `⌘0` | Switch all 10 themes (**Vinyl**, **Lyrics**, **Mini**, **Jewel Case CD**, **Cinema Poster Clock**, **3D Kinetic**, **Constellation**, **Rainy Window**, **Retro Amp**, **Pixel Lo-Fi**) |
+| `⌘1` – `⌘0`, `⇧⌘H` | Switch all 11 themes (**Vinyl**, **Lyrics**, **Mini**, **Jewel Case CD**, **Cinema Poster Clock**, **3D Kinetic**, **Constellation**, **Rainy Window**, **Retro Amp**, **Pixel Lo-Fi**, **Horizon Studio**) |
+| `⌘]` / `⌘[` · `⌥⌘1`–`4` | Cycle all 22 **Horizon Studio** worlds or jump straight to **Horizon**, **Pixel Scenes**, **Art**, or **Minimal** (works in Full Screen!) |
+| `⇧⌘G` | Toggle **macOS Liquid Glass Window Mode** (real behind-window refraction over your desktop wallpaper) |
 | `⇧⌘E` | Toggle **Multi-Mode Moving Neon Edge Lights** (5 behaviors · 6 color palettes) |
 | `⇧⌘W` | Toggle **All-Theme Live Desktop Wallpaper** |
 | `⇧⌘N` | Toggle **MacBook Notch Dynamic Island Pill** |

@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.3.3 — 2026-12-25
+- **Horizon Studio (`⇧⌘H`) — 22 Interactive Worlds Across 4 Separated Tabs**:
+  - **Horizon (6 Nocturnal Worlds):** *Aurora, Desert, Woods, City, Snow, Ocean* — smooth animated flat-vector landscapes with bold left-aligned synced lyrics and translucent glass transport pills.
+  - **Pixel Scenes (6 Animated Pixel-Art Worlds):** *Sakura, Autumn, Sunset, Rain City, Cosmos, Cabin* — Bayer-dithered animated pixel worlds with a bottom-left retro cream synced lyrics & transport card.
+  - **Art (5 Gallery Art Worlds):** *Paper, Bauhaus, Synthwave, Mesh, Sumi* — sculpted paper waves, Bauhaus geometry, scrolling neon synthwave horizon, GPU-accelerated `MeshGradient`, and Sumi-e ink wash with automatic dark-ink lyric contrast on cream paper scenes.
+  - **Minimal (5 Architectural Minimal Worlds):** *Terracotta, Sky, Sage, Obsidian, Cream* — pixel-matched gallery palettes, dead-center synced lyrics, and a centered scrubbable hairline progress bar & circular transport buttons.
+- **Distraction-Free Full Screen Switching**: Top-right Horizon switcher pills disappear cleanly in native Full Screen (`⌃⌘F`) for an edge-to-edge canvas — switch worlds seamlessly via **top-right hot-corner hover**, **`⌘]` / `⌘[` & `⌥⌘1`–`4`** keyboard shortcuts (with a 1.2s HUD pill), **right-click context menu**, or **`Themes → Horizon Worlds (22)`**.
+- **Liquid Glass Window Mode (`⇧⌘G`)**: Optional real behind-window macOS Liquid Glass refraction that lets your desktop wallpaper shine cleanly through your Repi player window (auto-falling back in Full Screen and opaque themes).
+
 ## v1.3.2 — 2026-12-25
 - **Rainy Window (`⌘8`) — Matte & Dark Glass Modes**: Midnight rainfall on wet window glass with 120Hz big glowing floating lyrics, resting condensation droplets, bokeh lights, and a 1-click **Matte / Dark Glass** finish switcher (persisted across app & live wallpaper modes).
 - **Retro Amp Deck (`⌘9`)**: Full-screen classic 90s Platinum deck featuring a pixelated CRT artwork monitor, working mechanical transport buttons, spinning pixel-art silver CD, interactive 10-band EQ + live spectrum visualizer, Spatial Audio DSP buttons, and a full-scrollable Playlist / Synced Lyrics window.
