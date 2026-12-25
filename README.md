@@ -83,6 +83,30 @@ Four curated collections inside one studio stage — switch worlds silently in F
 
 <table>
   <tr>
+    <td><img src="assets/shot-40.jpg" alt="Horizon Studio — Aurora Borealis Over Arctic Peaks" /></td>
+    <td><img src="assets/shot-41.jpg" alt="Horizon Studio — Crescent Moon Desert Dunes" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Horizon · Aurora — Northern Lights &amp; Arctic Peaks</b></td>
+    <td align="center"><b>Horizon · Desert — Crescent Moon &amp; Twilight Dunes</b></td>
+  </tr>
+  <tr>
+    <td><img src="assets/shot-42.jpg" alt="Horizon Studio — Moonlit Pine Woods & Fireflies" /></td>
+    <td><img src="assets/shot-43.jpg" alt="Horizon Studio — Midnight City Skyline" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Horizon · Woods — Pine Forest &amp; Fireflies</b></td>
+    <td align="center"><b>Horizon · City — Midnight Skyline &amp; Moon</b></td>
+  </tr>
+  <tr>
+    <td><img src="assets/shot-44.jpg" alt="Horizon Studio — Moonlit Snow Peaks" /></td>
+    <td><img src="assets/shot-45.jpg" alt="Horizon Studio — Midnight Moonlit Ocean" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Horizon · Snow — Starry Alpine Snow Peaks</b></td>
+    <td align="center"><b>Horizon · Ocean — Shimmering Moonlit Sea</b></td>
+  </tr>
+  <tr>
     <td><img src="assets/shot-26.jpg" alt="Horizon Studio Art — Synthwave Grid & Sliced Sunset" /></td>
     <td><img src="assets/shot-27.jpg" alt="Horizon Studio Art — Layered Paper Waves" /></td>
   </tr>
