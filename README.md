@@ -74,8 +74,19 @@ Powered by **macOS 15+ native Core Audio Process Taps**, Repi intercepts system 
 > **Stop paying separately for every viral Mac music theme.** Repi packs **11 studio themes & 32+ visual stages** into one lightweight `~3.2 MB` native SwiftUI app:
 > **Horizon Studio — 22 Worlds (`⇧⌘H`)** • **Liquid Glass Window Mode (`⇧⌘G`)** • **Studio Vinyl (`⌘1`)** • **Word-Synced Lyrics (`⌘2`)** • **Mini Liquid Glass (`⌘3`)** • **Jewel Case CD (`⌘4`)** • **Cinema Poster Clock (`⌘5`)** • **3D Kinetic Word Stage (`⌘6`)** • **Constellation Star-Map (`⌘7`)** • **Rainy Window — Matte & Dark Glass (`⌘8`)** • **Retro Amp Deck (`⌘9`)** • **Pixel Lo-Fi — Blue & Pink (`⌘0`)** — plus **5-Mode Multi-Color Neon Edge Lights (`⇧⌘E`)** across every live desktop wallpaper!
 
-### 0. NEW — Horizon Studio: 22 Interactive Worlds (`⇧⌘H`) & Clean Full Screen
-Four curated collections inside one studio stage — switch worlds silently in Full Screen with **`⌘]` / `⌘[`**, jump categories with **`⌥⌘1`–`4`**, right-click anywhere, or glide to the top-right hot corner:
+### 0. NEW — macOS Liquid Glass Window Mode (`⇧⌘G`) & Horizon Studio: 22 Interactive Worlds (`⇧⌘H`)
+
+Turn your entire Repi player window into **true behind-window macOS Liquid Glass (`⇧⌘G`)** so your desktop wallpaper refracts seamlessly through the spinning vinyl turntable, lyrics, and controls — complete with a crisp luminous glass border and live MacBook Notch Dynamic Island.
+
+<a href="https://repi-app.pages.dev#preview">
+  <img src="assets/shot-46.jpg" alt="Repi macOS Liquid Glass Window Mode with Spinning Vinyl and MacBook Notch Dynamic Island" width="100%" />
+</a>
+
+<sub><i>True behind-window macOS Liquid Glass Window Mode (⇧⌘G) — your desktop wallpaper glows right through Repi's Studio Vinyl stage.</i></sub>
+
+<br />
+
+Four curated collections inside **Horizon Studio (`⇧⌘H`)** — switch worlds silently in Full Screen with **`⌘]` / `⌘[`**, jump categories with **`⌥⌘1`–`4`**, right-click anywhere, or glide to the top-right hot corner:
 - **Horizon (6 Nocturnal Worlds):** *Aurora, Desert, Woods, City, Snow, Ocean*
 - **Pixel Scenes (6 Animated Pixel-Art Worlds):** *Sakura, Autumn, Sunset, Rain City, Cosmos, Cabin* with retro cream lyric card
 - **Art (5 Gallery Art Worlds):** *Paper, Bauhaus, Synthwave, Mesh, Sumi* with adaptive light/dark ink lyrics & glass transport pill
