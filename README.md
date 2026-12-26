@@ -4,7 +4,7 @@
 
 ### Your music, framed like *studio vinyl* & *liquid glass*.
 
-**11 Native Studio Themes & 32+ Visual Stages • Horizon Studio (22 Worlds: Horizon, Pixel Scenes, Art & Minimal) • macOS Liquid Glass Window Mode • Rainy Window (Matte & Dark Glass) • Retro Amp Deck • Pixel Lo-Fi (Blue & Pink) • 3D Kinetic Word Stage • Constellation Star-Map • Spinning 180g Vinyl • Millisecond Word-Synced Lyrics • Real-Time 7000D & 16D Spatial Audio • MacBook Notch Dynamic Island • All-Theme Live Desktop Wallpaper + Moving Neon Edge Lights**
+**11 Native Studio Themes & 32+ Visual Stages • 13 One-Click Vibe Presets • Core Audio Studio 3.0 (8 HRTF Spatial Modes, Live 10-Band EQ, Harmonic Bass Exciter, Per-Device Auto-Profiles & Real-Time `vDSP` FFT) • 10-Layer Procedural Ambient Sound Mixer • Live Synced MacBook Notch Lyrics & Menu Bar Ticker • Offline Lyrics Romanization & Translation • Horizon Studio (22 Worlds) • Liquid Glass Window Mode • 1080p Force YouTube Music Video Backdrops**
 
 <br />
 
@@ -41,7 +41,9 @@
 
 **Repi** is a pure native Swift/SwiftUI music companion and real-time spatial audio studio for macOS. Instead of forcing you to switch streaming services, Repi connects live to whatever you already listen to — **Apple Music, Spotify, YouTube Music, SoundCloud, Tidal, and local FLAC/MP3/WAV files** — and transforms your Mac into an atmospheric visual & acoustic stage.
 
-- **Zero Electron bloat** — pure native macOS binary (`~3.2 MB`) with GPU-accelerated Metal rendering
+- **Zero Electron bloat** — pure native macOS binary (`~3.4 MB`) with GPU-accelerated Metal rendering
+- **Core Audio Studio 3.0 + 10-Layer Ambient Sound Mixer** — zero-driver 8-mode HRTF spatial audio, live 10-band biquad EQ, harmonic bass exciter, per-device AirPods/Speaker auto-profiles, real-time `vDSP` FFT beat visuals, and 10 soothing offline ambient soundscapes (*Rain on Glass, Vinyl Crackle, Fireplace, Brown Noise, Lo-Fi Café, Ocean Waves, Night Wind, Thunder, Crickets*)
+- **13 One-Click Vibe Presets + Live Notch Lyrics & Romanize/Translate** — transform your whole Mac setup in one click, stream synced lyrics under your MacBook notch or in the menu bar (`⌥⌘N` / `⌥⌘T`), and romanize/translate non-English songs instantly
 - **1080p HD Background Music Videos (`⌘B` / `⇧⌘Y`)** — automatic native Apple animated covers by default, plus 1-click **Force YouTube Music Video** mode (subtitle-free, muted, synced play/pause/seek) for virtually any song
 - **Smart zero-idle CPU** — pauses animations automatically when music pauses or the window is hidden
 - **Pay once, own forever** — **\$5.99 / ₹499** one-time lifetime license for up to 2 Macs, with free lifetime updates

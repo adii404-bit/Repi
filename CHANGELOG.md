@@ -1,5 +1,23 @@
 # Changelog
 
+## v1.4.0 — 2026-12-26
+- **Core Audio Studio 3.0 & Real-Time `vDSP` FFT Visuals**:
+  - **Live 10-Band Biquad Graphic EQ (`60 Hz – 16 kHz`):** Zero-allocation studio biquad EQ with 8 curated presets (*Flat, Pop, Hip-Hop, Rock, Vocal, Late Night, Acoustic, Bass+*) and live sliders in both the new `Audio Studio → 10-Band EQ` tab and Retro Amp's 10 vertical sliders — shapes Spotify, Apple Music, YouTube Music, and local audio in real time.
+  - **Real Audio-Reactive `vDSP` FFT Spectrum & Kick Beat Detection:** Apple `Accelerate` 1024-point FFT drives Retro Amp's 28-band LED spectrum, MacBook Notch Dynamic Island waveform, and Neon Edge Lights (`Beat Pulse`) directly from live audio.
+  - **Psychoacoustic Harmonic Bass Exciter + 16-Tap HRTF Pinna FIR:** Synthesizes warm 2nd/3rd harmonics (`95–260 Hz`) for deeper bass on MacBook speakers and earbuds without rattle, plus 16-tap directional pinna convolution for sharper front/rear/overhead spatial imaging.
+  - **2ms Lookahead RMS Limiter + Auto-Loudness Leveling:** Transparent peak protection with optional `-14 dBFS` loudness leveling across quiet and loud tracks.
+  - **Per-Device Audio Auto-Profiles:** Automatically detects **AirPods**, **Headphones**, and **MacBook Speakers** and remembers/restores your separate Spatial + EQ setup per device the instant you switch outputs.
+- **10-Layer Soothing Procedural Ambient Sound Mixer**:
+  - Mix any combination of **10 zero-asset offline ambient layers** (*Rain on Glass, Vinyl Crackle, Fireplace, Brown Noise, Pink Noise, Lo-Fi Café, Ocean Waves, Night Wind, Distant Thunder, Night Crickets*) with 6 quick recipes, Master Volume, and instant 1-click **Ambient Off** controls in the top bar, Menu Bar popover, and macOS menus.
+- **13 Curated 1-Click Vibe Presets (`Vibes`)**:
+  - One click configures Theme, Horizon World, Liquid Glass, Edge Lights, YouTube Video, Spatial Audio, 10-Band EQ, and Ambient Soundscape (*Late Night Focus, Desk Flex, Vinyl Café, Club & Hype, Retro Studio, Midnight Lyrics, Sakura Chill, Cozy Cabin, Deep Work, Stormy Night, Ocean Drift, Starlight Zen,* and *Clean Reset*).
+- **Live Synced Notch Lyrics (`⌥⌘N`) & Menu Bar Live Ticker (`⌥⌘T`)**:
+  - Optional click-through 1-line synced lyric strip tucked cleanly under the MacBook Notch Dynamic Island, plus a live Now-Playing / Lyric ticker directly in the macOS menu bar.
+- **Lyrics Romanize & Translate Toggle**:
+  - Switch cleanly between **Original**, instant offline **Romanize** (Hindi/Devanagari, Punjabi, Korean Hangul, Japanese Kana/Kanji, Mandarin Pinyin, Cyrillic, Arabic, Thai, Greek), and cached **English Translation** subtitles right inside Lyrics mode, Notch Lyrics, and the Menu Bar Ticker.
+- **Liquid Glass First-Run Quick Tour & Privacy Explainer**:
+  - Native macOS Liquid Glass 3-card skippable onboarding tour (with live check/uncheck preview chips, replayable via `Repi → Repi Quick Tour…`) plus an inline System Audio privacy reassurance banner inside `Audio Studio`.
+
 ## v1.3.5 — 2026-12-26
 - **Studio Spatial Audio Engine 2.0 (8 HRTF Presets + Live Sliders)**:
   - **120 Hz Sub-Bass Anchor:** Keeps kicks and deep sub-bass locked dead-center with full punch while vocals, guitars, and synths orbit 360° around your head.
