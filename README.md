@@ -41,7 +41,8 @@
 
 **Repi** is a pure native Swift/SwiftUI music companion and real-time spatial audio studio for macOS. Instead of forcing you to switch streaming services, Repi connects live to whatever you already listen to — **Apple Music, Spotify, YouTube Music, SoundCloud, Tidal, and local FLAC/MP3/WAV files** — and transforms your Mac into an atmospheric visual & acoustic stage.
 
-- **Zero Electron bloat** — pure native macOS binary (`~2.4 MB`) with GPU-accelerated Metal rendering
+- **Zero Electron bloat** — pure native macOS binary (`~3.2 MB`) with GPU-accelerated Metal rendering
+- **1080p HD Background Music Videos (`⌘B` / `⇧⌘Y`)** — automatic native Apple animated covers by default, plus 1-click **Force YouTube Music Video** mode (subtitle-free, muted, synced play/pause/seek) for virtually any song
 - **Smart zero-idle CPU** — pauses animations automatically when music pauses or the window is hidden
 - **Pay once, own forever** — **\$5.99 / ₹499** one-time lifetime license for up to 2 Macs, with free lifetime updates
 
@@ -335,7 +336,8 @@ Run Repi purely from the Menu Bar (hidden from the Dock when closed, with option
 | `⇧⌘W` | Toggle **All-Theme Live Desktop Wallpaper** |
 | `⇧⌘N` | Toggle **MacBook Notch Dynamic Island Pill** |
 | `⇧⌘S` | Copy **1-Click 1080×1350 Frosted-Glass Lyric Share Card** |
-| `⌘B` | Toggle **Automatic Motion Cover Video** |
+| `⌘B` | Toggle **Auto Background Video (Default)** (Apple HD Animated Cover & iTunes MV) |
+| `⇧⌘Y` | Toggle **Force YouTube Music Video** (1080p HD muted, subtitle-free official music video for virtually any song) |
 | `⌘L` | Open **Apple Music Playlists, Search & Up Next** |
 | `⌘R` | Global quick summon / hide from any app |
 | `⌃⌘F` | Native macOS Full Screen |

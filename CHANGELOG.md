@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.3.4 — 2026-12-26
+- **Force YouTube Music Video Mode (`⇧⌘Y`)**: Added a sleek 3-mode Background Video switcher in the top toolbar, Liquid Glass Menu Bar, and `View` menu:
+  - **Off (`⌘B`)** — pure theme & cover backdrop.
+  - **Auto Video (Default)** — lightweight native Apple HD Animated Cover / iTunes MV preview with automatic cover fallback.
+  - **Force YouTube Music Video (`⇧⌘Y`)** — automatically resolves and streams the full-length **1080p Full HD** official YouTube music video for virtually any playing song (pop, hip-hop, Bollywood, indie, K-pop, and more), muted, click-through, closed-captions disabled, cloaked cleanly during seeks/buffering (zero spinner or play-button flashes), and synced to play/pause/scrubbing with automatic failover if an owner disables embedding.
+
 ## v1.3.3 — 2026-12-25
 - **Horizon Studio (`⇧⌘H`) — 22 Interactive Worlds Across 4 Separated Tabs**:
   - **Horizon (6 Nocturnal Worlds):** *Aurora, Desert, Woods, City, Snow, Ocean* — smooth animated flat-vector landscapes with bold left-aligned synced lyrics and translucent glass transport pills.
