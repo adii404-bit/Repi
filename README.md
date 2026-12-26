@@ -50,28 +50,46 @@
 
 ---
 
-## 🎧 Built-In 7000D & 16D Spatial Audio Engine
+## 🎧 Core Audio Studio 3.0 — 8 HRTF Modes, Live 10-Band EQ, vDSP FFT & 10-Layer Ambient Mixer
 
-Most music players only change how your screen looks. **Repi upgrades how every app on your Mac sounds — in real time.**
+Most music players only change how your screen looks. **Repi upgrades how every app on your Mac sounds — in real time, 100% on-device.**
 
-Powered by **macOS 15+ native Core Audio Process Taps**, Repi intercepts system audio cleanly and runs a zero-allocation, low-latency binaural DSP engine live over **Apple Music, Spotify, YouTube Music, Chrome, and Safari** — with **zero virtual audio drivers**, no BlackHole/Loopback installs, and instant 1-click switching right from the top bar or Liquid Glass Menu Bar.
+Powered by **macOS 15+ native Core Audio Process Taps** and **Apple `Accelerate` (`vDSP`) FFT**, Repi runs a zero-allocation studio DSP chain live over **Apple Music, Spotify, YouTube Music, Chrome, and Safari** — with **zero virtual audio drivers**, no BlackHole/Loopback installs, and **automatic Per-Device Audio Profiles** that remember separate Spatial + EQ setups for your AirPods, Headphones, and MacBook Speakers.
 
 <a href="https://repi-app.pages.dev#audio-engine">
-  <img src="assets/shot-15.jpg" alt="Repi Liquid Glass Menu Bar with live Off, 7000D, 16D, Hall, Bass Spatial Audio strip" width="100%" />
+  <img src="assets/shot-15.jpg" alt="Repi Liquid Glass Menu Bar with live Audio Studio & Ambient controls" width="100%" />
 </a>
 
-### Spatial Audio Presets (Works on Any Headphones)
+### Audio Studio 3.0 Capabilities
+
+- **🎛️ Live 10-Band Biquad Graphic EQ (`60 Hz – 16 kHz`):** 10 zero-allocation Audio EQ Cookbook biquads (`-12 dB` to `+12 dB`) with **8 studio presets** (*Flat, Pop, Hip-Hop, Rock, Vocal, Late Night, Acoustic, Bass+*) controllable from both `Audio Studio → 10-Band EQ` and **Retro Amp's** 10 vertical sliders.
+- **📊 Real-Time `vDSP` FFT Spectrum & Kick Beat Detection:** 1024-point `vDSP_fft_zrip` spectrum + `40–145 Hz` sub-bass beat detector drives **Retro Amp's 28-band LED meter**, **MacBook Notch Dynamic Island waveform**, and **Moving Neon Edge Lights (`Beat Pulse`)** straight from live audio.
+- **🔊 Psychoacoustic Harmonic Bass Exciter + 120 Hz Sub-Bass Anchor:** Keeps sub-bass centered while synthesizing warm 2nd/3rd harmonics (`95–260 Hz`) so MacBook built-in speakers and earbuds sound noticeably deeper without woofer rattle.
+- **🛡️ 2ms Lookahead RMS Limiter + Auto-Loudness Leveling:** Transparent peak protection even at `+12 dB` EQ, plus optional `-14 dBFS` noise-gated loudness normalization across quiet and loud tracks.
+- **🎧 Automatic Per-Device Audio Profiles:** Reads connected hardware (`AirPods`, `Headphones`, `MacBook Speakers` + 3.5mm jack detection) and auto-restores your preferred Spatial + EQ curve every time you switch outputs.
+- **🌧️ 10-Layer Soothing Procedural Ambient Sound Mixer:** Zero-asset offline stereo synthesizer lets you mix **Rain on Glass, Vinyl Crackle, Fireplace, Brown Noise, Pink Noise, Lo-Fi Café, Ocean Waves, Night Wind, Distant Thunder, and Night Crickets** — with **6 quick recipes** and instant **1-click Ambient Off** controls in the top bar, Menu Bar popover, and macOS menus.
+
+### 8 Spatial Audio HRTF Presets (Works on Any Headphones or MacBook Speakers)
 
 | Mode | What It Does Under the Hood | Best For |
 | :--- | :--- | :--- |
-| **🌀 16D Sphere** | **Dual-axis 3D holographic soundstage** — combines a faster 360° horizontal azimuth orbit with an independent vertical elevation & depth sweep, deep **0.85 ms** binaural Interaural Time Delay (ITD), overhead pinna air shimmer, wide mid/side stereo expansion, and lush cathedral reflections. | Late-night headphone sessions, electronic, hip-hop & cinematic tracks |
-| **🌐 7000D Orbit** | **Smooth 360° binaural head rotation** — orbits the stereo stage smoothly around your head (~9s cycle) using true ITD/ILD psychoacoustics, rear-head pinna acoustic shadowing when sound sweeps behind you, and warm stereo hall diffusion. | Immersive 8D/spatial listening without harsh panning |
-| **🏟️ Concert Hall** | **4-tap damped Schroeder reverb arena** — prime-length stereo comb diffusers with gentle mid/side stereo widening that open vocals and acoustic instruments into a live concert hall. | Live albums, acoustic sets, indie & orchestral music |
-| **🔊 Deep Bass** | **120 Hz anchored sub-bass punch + 7.8 kHz air EQ** — lifts sub-bass weight and vocal clarity through a warm `tanh` soft-clip limiter so tracks hit noticeably harder without ever distorting. | Everyday listening, hip-hop, pop & rock |
+| **🌀 16D Sphere** | **Dual-axis 3D holographic soundstage** — 360° horizontal azimuth orbit + vertical elevation sweep, **16-tap binaural HRTF pinna FIR convolution**, fractional-sample ITD, anchored 120 Hz sub-bass, and lush diffused hall reflections. | Late-night headphone sessions, electronic, hip-hop & cinematic tracks |
+| **🌐 7000D Orbit** | **Smooth 360° binaural head rotation** — fractional-sample ITD/ILD psychoacoustics with 16-tap rear-head pinna shadowing and 160 Hz high-passed early room reflections. | Immersive 8D/spatial listening without harsh panning |
+| **🏟️ Concert Hall** | **6-tap Early Reflections + 3-stage All-Pass diffused arena** — prime-length stereo comb diffusers with gentle mid/side stereo widening for velvety, non-metallic concert space. | Live albums, acoustic sets, indie & orchestral music |
+| **🔊 Deep Bass** | **120 Hz anchored sub-bass punch + Harmonic Bass Exciter + 7.8 kHz air shelf** — transparent 2ms lookahead limiter keeps tracks punchy with zero clipping. | Everyday listening, hip-hop, pop & rock |
 | **🎧 Studio Crossfeed** | **Bauer/Linkwitz nearfield speaker crossfeed** — subtle `0.28 ms` delayed `720 Hz` opposite-ear acoustic blend + studio early reflections to eliminate headphone listening fatigue. | Long coding, studying & studio reference sessions |
 | **🌌 Ethereal Cathedral** | **Ultra-wide 3-stage All-Pass diffused cathedral hall** — 160 Hz high-passed early reflections + shimmering high-shelf air without orbit spinning. | Ambient, lo-fi, acoustic & late-night chill |
-| **🚗 Car / Club Sub** | **Tight cabin early reflections + warm 68 Hz resonant sub-bass thump** — punchy low-end cabin acoustics with live Orbit Speed, Space & Hall, and Bass Punch sliders + automatic AirPods reconnect. | Hip-hop, EDM, bass-heavy tracks |
-| **🔇 Off** | Cleanly tears down the Core Audio Process Tap — zero background processing, zero leftover audio devices. | Studio reference / uncolored playback |
+| **🚗 Car / Club Sub** | **Tight cabin early reflections + warm 68 Hz resonant sub-bass thump** — punchy low-end cabin acoustics with live Orbit Speed, Space & Hall, Bass Punch, and Harmonic Exciter sliders. | Hip-hop, EDM, bass-heavy tracks |
+| **🔇 Off** | Cleanly tears down the Core Audio Process Tap (when EQ/Exciter/Auto-Level are off) — zero background processing, zero leftover audio devices. | Studio reference / uncolored playback |
+
+---
+
+## ✨ 13 One-Click Vibe Presets, Live Notch Lyrics & Offline Romanize / Translate
+
+- **13 Curated 1-Click Vibe Presets (`Vibes`):** Transform your entire setup (Theme + Horizon World + Liquid Glass + Edge Lights + YouTube Video + Spatial Mode + 10-Band EQ + Ambient Soundscape) in one click — *Late Night Focus, Desk Flex, Vinyl Café, Club & Hype, Retro Studio, Midnight Lyrics, Sakura Chill, Cozy Cabin, Deep Work, Stormy Night, Ocean Drift, Starlight Zen,* and *Clean Reset*.
+- **Live Synced MacBook Notch Lyrics (`⌥⌘N`) & Menu Bar Live Ticker (`⌥⌘T`):** Stream a sleek click-through 1-line synced lyric strip right under your MacBook notch, or display live lyrics / `Title — Artist` directly in your macOS menu bar.
+- **Instant Offline Lyrics Romanize & English Translate:** Toggle cleanly between **Original**, **Romanize** (0ms offline macOS ICU transliteration for Hindi/Devanagari, Punjabi, Korean Hangul, Japanese Kana/Kanji, Mandarin Pinyin, Cyrillic, Arabic, Thai & Greek), and cached **Translate** subtitles right inside Lyrics mode, Notch Lyrics, and the Menu Bar Ticker.
+- **Native Liquid Glass First-Run Tour:** Interactive 3-card skippable Liquid Glass tour (replayable anytime via `Repi → Repi Quick Tour…`).
 
 ---
 
@@ -340,6 +358,8 @@ Run Repi purely from the Menu Bar (hidden from the Dock when closed, with option
 | `⇧⌘E` | Toggle **Multi-Mode Moving Neon Edge Lights** (5 behaviors · 6 color palettes) |
 | `⇧⌘W` | Toggle **All-Theme Live Desktop Wallpaper** |
 | `⇧⌘N` | Toggle **MacBook Notch Dynamic Island Pill** |
+| `⌥⌘N` | Toggle **Live Synced Notch Lyrics** (1-line click-through lyric bar under your MacBook notch) |
+| `⌥⌘T` | Toggle **Menu Bar Now-Playing / Live Lyric Ticker** |
 | `⇧⌘S` | Copy **1-Click 1080×1350 Frosted-Glass Lyric Share Card** |
 | `⌘B` | Toggle **Auto Background Video (Default)** (Apple HD Animated Cover & iTunes MV) |
 | `⇧⌘Y` | Toggle **Force YouTube Music Video** (1080p HD muted, subtitle-free official music video for virtually any song) |
