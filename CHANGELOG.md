@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.3.5 — 2026-12-26
+- **Studio Spatial Audio Engine 2.0 (8 HRTF Presets + Live Sliders)**:
+  - **120 Hz Sub-Bass Anchor:** Keeps kicks and deep sub-bass locked dead-center with full punch while vocals, guitars, and synths orbit 360° around your head.
+  - **Fractional-Sample ITD + HRTF Head Shadowing & Pinna Elevation Cues:** Smooth interpolated sub-sample delays, frequency-dependent far-ear head shadowing (`~1.8 kHz`), rear-head pinna notch (`~7.5 kHz`), and overhead air lift (`~9 kHz`).
+  - **Early Reflections + 3-Stage All-Pass Diffusers:** 160 Hz high-passed 6-tap stereo early room reflections + 3 cascaded Schroeder all-pass diffusers per ear for velvety, non-metallic studio hall space.
+  - **3 New Presets:** **Studio Crossfeed** (audiophile nearfield speaker soundstage), **Ethereal Cathedral** (lush ultra-wide hall shimmer), and **Car / Club Sub** (tight cabin acoustics + warm 68 Hz punch) alongside `7000D Orbit`, `16D Sphere`, `Concert Hall`, `Deep Bass`, and `Off`.
+  - **Live Spatial Audio Studio Popover:** Real-time **Orbit Speed**, **Space & Hall**, and **Bass Punch** sliders with 40ms click-free parameter ramping and automatic AirPods / output-device reconnect (`kAudioHardwarePropertyDefaultOutputDevice`).
+- **Auto-Expiring Trial License Keys:** Added server-enforced and client-verified timed trial key support (while all paid lifetime keys remain permanently valid with zero expiration).
+
 ## v1.3.4 — 2026-12-26
 - **Force YouTube Music Video Mode (`⇧⌘Y`)**: Added a sleek 3-mode Background Video switcher in the top toolbar, Liquid Glass Menu Bar, and `View` menu:
   - **Off (`⌘B`)** — pure theme & cover backdrop.
