@@ -1,5 +1,17 @@
 # Changelog
 
+## v1.5.0 — 2026-12-27
+- **Pro Core Audio Engine Upgrade (Zero-Driver Real-Time macOS DSP)**:
+  - **Smart Per-App Audio Isolation (`Exclude Calls` / `Music Apps Only` / `All System Audio`):** Automatically excludes Zoom, FaceTime, Discord, Slack, Microsoft Teams, Webex, WhatsApp, and Telegram by default so voice and video calls remain untouched, or lets you lock processing strictly to Music Apps Only.
+  - **Real AirPods 3D Head-Tracking (`100 Hz` CoreMotion):** Live yaw & pitch orientation tracking via `CMHeadphoneMotionManager` anchors the 3D soundstage to your MacBook screen as you turn your head, complete with a 1-click **Center** button.
+  - **26-Model Harman Target AutoEQ Calibration:** Automatically matches connected hardware (*AirPods Pro/Max/3/4, MacBook Pro/Air Speakers, Sony WH/WF-1000XM4/XM5, Bose QC, Sennheiser HD600/650/Momentum 4, ATH-M50x, DT770/990, Beats, Nothing Ear, Galaxy Buds, Marshall*, and more) and blends calibration non-destructively over your personal 10-band EQ.
+  - **Live `vDSP` FFT + Combined EQ Frequency Curve Visualizer:** Real-time 28-band `vDSP` FFT spectrum glides smoothly behind your live combined `(User EQ + AutoEQ)` frequency response curve inside `Audio Studio → 10-Band EQ`.
+  - **3-Band Linkwitz-Riley Mastering Dynamics Compressor:** Independent `<180 Hz`, `180–3.2 kHz`, and `>3.2 kHz` studio mastering dynamics add punch and vocal clarity without pumping.
+  - **Zero-Phase Mid/Side Vocal Matrix (`Karaoke` / `Vocal Focus` / `Night Guard`):** Complementary 2-pole center vocal remover (`220 Hz – 5.5 kHz`) keeping 100% bass & stereo sides for instant Karaoke, crisp Vocal Focus for podcasts/acoustics, and `<75 Hz` Night Guard rumble filtering.
+  - **Viral Tape Speed & Pitch Deck (`Slowed + Reverb 0.84×`, `Sped Up 1.14×`, `Nightcore 1.22×`, `Deep Slow 0.76×`):** True `AVAudioUnitVarispeed` + cathedral reverb on Local FLAC/MP3, native `playbackRate` + cathedral reverb on YouTube Music / SoundCloud / Browser, and zero-allocation Dual-Head Hann Fractional-Delay Pitch Shifter + cathedral hall on Spotify & Apple Music.
+- **UI Polish**:
+  - Clean `Audio Studio` header styling and pixel-centered circular glass top-bar menu controls (`Edge Lights`, `Background Video`, `Share`, `Add to Playlist`).
+
 ## v1.4.0 — 2026-12-26
 - **Core Audio Studio 3.0 & Real-Time `vDSP` FFT Visuals**:
   - **Live 10-Band Biquad Graphic EQ (`60 Hz – 16 kHz`):** Zero-allocation studio biquad EQ with 8 curated presets (*Flat, Pop, Hip-Hop, Rock, Vocal, Late Night, Acoustic, Bass+*) and live sliders in both the new `Audio Studio → 10-Band EQ` tab and Retro Amp's 10 vertical sliders — shapes Spotify, Apple Music, YouTube Music, and local audio in real time.

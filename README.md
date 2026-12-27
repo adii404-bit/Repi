@@ -2,9 +2,9 @@
 
 # Repi for macOS
 
-### Your music, framed like *studio vinyl* & *liquid glass*.
+### Real-time studio spatial audio & *liquid glass* for every track on your Mac.
 
-**11 Native Studio Themes & 32+ Visual Stages • 13 One-Click Vibe Presets • Core Audio Studio 3.0 (8 HRTF Spatial Modes, Live 10-Band EQ, Harmonic Bass Exciter, Per-Device Auto-Profiles & Real-Time `vDSP` FFT) • 10-Layer Procedural Ambient Sound Mixer • Live Synced MacBook Notch Lyrics & Menu Bar Ticker • Offline Lyrics Romanization & Translation • Horizon Studio (22 Worlds) • Liquid Glass Window Mode • 1080p Force YouTube Music Video Backdrops**
+**Zero-Driver Core Audio Studio (8 HRTF Spatial Modes • 100 Hz Real AirPods 3D Head-Tracking • 26-Model Harman AutoEQ Calibration • Live 10-Band Biquad EQ + Real-Time `vDSP` FFT Curve • Smart Per-App Call Isolation • 3-Band Linkwitz-Riley Mastering Dynamics • Zero-Phase Mid/Side Karaoke & Vocal Focus • Viral Slowed + Reverb / Sped Up / Nightcore Pitch Deck • 10-Layer Procedural Ambient Sound Mixer • Per-Device AirPods Auto-Profiles) + 11 Native Themes & 32+ Liquid Glass, Horizon & Studio Vinyl Visual Stages**
 
 <br />
 
@@ -12,26 +12,26 @@
   <a href="https://repi-app.pages.dev">
     <img src="https://img.shields.io/badge/Get%20Repi%20for%20Mac-%245.99%20%2F%20%E2%82%B9499%20One--Time-FF5C5C?style=for-the-badge&logo=apple&logoColor=white" alt="Get Repi for Mac" />
   </a>
-  <a href="https://repi-app.pages.dev#preview">
-    <img src="https://img.shields.io/badge/Interactive%20Web%20Preview-repi--app.pages.dev-18181B?style=for-the-badge" alt="Interactive Preview" />
+  <a href="https://repi-app.pages.dev#audio-engine">
+    <img src="https://img.shields.io/badge/Explore%20Audio%20Engine-repi--app.pages.dev-18181B?style=for-the-badge" alt="Explore Audio Engine" />
   </a>
 </p>
 
 <p>
   <img src="https://img.shields.io/badge/macOS-15%20Sequoia%2B-0A0A0E?style=flat-square&logo=apple" alt="macOS 15+" />
   <img src="https://img.shields.io/badge/Apple%20Silicon-M1%20%7C%20M2%20%7C%20M3%20%7C%20M4-0A0A0E?style=flat-square" alt="Apple Silicon" />
-  <img src="https://img.shields.io/badge/Built%20With-100%25%20Native%20Swift%20%26%20Core%20Audio-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
-  <img src="https://img.shields.io/badge/DSP-7000D%20%26%2016D%20Spatial%20Audio-8B5CF6?style=flat-square" alt="Spatial Audio" />
+  <img src="https://img.shields.io/badge/DSP-Zero--Driver%20Core%20Audio%20%2B%20vDSP%20FFT-8B5CF6?style=flat-square" alt="Core Audio DSP" />
+  <img src="https://img.shields.io/badge/Calibration-26%20Harman%20AutoEQ%20%2B%20AirPods%203D-3B82F6?style=flat-square" alt="AutoEQ & AirPods 3D" />
   <img src="https://img.shields.io/badge/License-One--Time%20%C2%B7%20No%20Subscription-10B981?style=flat-square" alt="One-Time License" />
 </p>
 
 <br />
 
-<a href="https://repi-app.pages.dev">
+<a href="https://repi-app.pages.dev#audio-engine">
   <img src="assets/shot-11.jpg" alt="Repi Studio Vinyl, Live Concert Video & MacBook Notch Pill" width="100%" />
 </a>
 
-<sub><i>Repi spinning 180g studio vinyl over live concert motion artwork with the MacBook Notch Dynamic Island active at the top.</i></sub>
+<sub><i>Repi's real-time zero-driver Core Audio Studio paired with 180g studio vinyl over live concert motion artwork and the MacBook Notch Dynamic Island.</i></sub>
 
 </div>
 
@@ -39,35 +39,44 @@
 
 ## What is Repi?
 
-**Repi** is a pure native Swift/SwiftUI music companion and real-time spatial audio studio for macOS. Instead of forcing you to switch streaming services, Repi connects live to whatever you already listen to — **Apple Music, Spotify, YouTube Music, SoundCloud, Tidal, and local FLAC/MP3/WAV files** — and transforms your Mac into an atmospheric visual & acoustic stage.
+**Repi** is a pure native Swift/SwiftUI **real-time Core Audio studio & visual music companion** for macOS. Instead of forcing you to install virtual kernel audio drivers or switch streaming services, Repi taps directly into whatever you already listen to — **Apple Music, Spotify, YouTube Music, SoundCloud, Tidal, and local FLAC/MP3/WAV files** — upgrading both how every track **sounds** and how your Mac **looks**.
 
-- **Zero Electron bloat** — pure native macOS binary (`~3.4 MB`) with GPU-accelerated Metal rendering
-- **Core Audio Studio 3.0 + 10-Layer Ambient Sound Mixer** — zero-driver 8-mode HRTF spatial audio, live 10-band biquad EQ, harmonic bass exciter, per-device AirPods/Speaker auto-profiles, real-time `vDSP` FFT beat visuals, and 10 soothing offline ambient soundscapes (*Rain on Glass, Vinyl Crackle, Fireplace, Brown Noise, Lo-Fi Café, Ocean Waves, Night Wind, Thunder, Crickets*)
-- **13 One-Click Vibe Presets + Live Notch Lyrics & Romanize/Translate** — transform your whole Mac setup in one click, stream synced lyrics under your MacBook notch or in the menu bar (`⌥⌘N` / `⌥⌘T`), and romanize/translate non-English songs instantly
-- **1080p HD Background Music Videos (`⌘B` / `⇧⌘Y`)** — automatic native Apple animated covers by default, plus 1-click **Force YouTube Music Video** mode (subtitle-free, muted, synced play/pause/seek) for virtually any song
-- **Smart zero-idle CPU** — pauses animations automatically when music pauses or the window is hidden
+- **Pro Zero-Driver Core Audio Studio** — native macOS 15+ Core Audio Process Taps with **Smart Per-App Call Isolation** (auto-excludes Zoom, FaceTime, Discord, Slack & Teams), **8 HRTF Spatial Modes**, **100 Hz Real AirPods 3D Head-Tracking**, **26-Model Harman Target AutoEQ**, **Live 10-Band Biquad EQ + Real-Time `vDSP` FFT Frequency Curve**, **3-Band Linkwitz-Riley Mastering Dynamics**, **Zero-Phase Mid/Side Karaoke / Vocal Focus / Night Guard**, **Viral Slowed + Reverb / Sped Up / Nightcore Pitch Deck**, and **Per-Device AirPods/Speaker Auto-Profiles**
+- **10-Layer Soothing Procedural Ambient Sound Mixer** — zero-asset offline stereo synthesizer (*Rain on Glass, Vinyl Crackle, Fireplace, Brown Noise, Pink Noise, Lo-Fi Café, Ocean Waves, Night Wind, Distant Thunder, Night Crickets*) with 6 recipes and 1-click Off
+- **32+ Native Liquid Glass & Animated Visual Stages + 13 One-Click Vibe Presets** — Horizon Studio (22 Worlds), Liquid Glass Window Mode, Studio Vinyl, Word-Synced Lyrics (with offline Romanize & English Translate), Live MacBook Notch Lyrics & Menu Bar Ticker, and 1080p Force YouTube Music Video backdrops
+- **Zero Electron bloat & smart zero-idle CPU** — pure native Swift binary (`~4 MB`) with GPU-accelerated Metal rendering that pauses animations automatically when idle
 - **Pay once, own forever** — **\$5.99 / ₹499** one-time lifetime license for up to 2 Macs, with free lifetime updates
 
 ---
 
-## 🎧 Core Audio Studio 3.0 — 8 HRTF Modes, Live 10-Band EQ, vDSP FFT & 10-Layer Ambient Mixer
+## 🎧 Zero-Driver Core Audio Engine — Spatial Audio, AirPods 3D, 26 AutoEQ, Live FFT, Mastering, Karaoke & Speed/Pitch
 
-Most music players only change how your screen looks. **Repi upgrades how every app on your Mac sounds — in real time, 100% on-device.**
+Most music apps only change how your screen looks. **Repi turns your entire Mac into a real-time, zero-allocation Core Audio studio — 100% on-device, with zero virtual audio drivers or kernel extensions.**
 
-Powered by **macOS 15+ native Core Audio Process Taps** and **Apple `Accelerate` (`vDSP`) FFT**, Repi runs a zero-allocation studio DSP chain live over **Apple Music, Spotify, YouTube Music, Chrome, and Safari** — with **zero virtual audio drivers**, no BlackHole/Loopback installs, and **automatic Per-Device Audio Profiles** that remember separate Spatial + EQ setups for your AirPods, Headphones, and MacBook Speakers.
+Powered by **macOS 15+ native Core Audio Process Taps**, **100 Hz CoreMotion AirPods Head-Tracking**, and **Apple `Accelerate` (`vDSP`) FFT**, Repi processes **Apple Music, Spotify, YouTube Music, Chrome, Safari, and local FLAC/MP3 files** live while keeping voice and video calls untouched.
 
 <a href="https://repi-app.pages.dev#audio-engine">
   <img src="assets/shot-15.jpg" alt="Repi Liquid Glass Menu Bar with live Audio Studio & Ambient controls" width="100%" />
 </a>
 
-### Audio Studio 3.0 Capabilities
+### What's Inside Repi's Audio Engine
 
-- **🎛️ Live 10-Band Biquad Graphic EQ (`60 Hz – 16 kHz`):** 10 zero-allocation Audio EQ Cookbook biquads (`-12 dB` to `+12 dB`) with **8 studio presets** (*Flat, Pop, Hip-Hop, Rock, Vocal, Late Night, Acoustic, Bass+*) controllable from both `Audio Studio → 10-Band EQ` and **Retro Amp's** 10 vertical sliders.
-- **📊 Real-Time `vDSP` FFT Spectrum & Kick Beat Detection:** 1024-point `vDSP_fft_zrip` spectrum + `40–145 Hz` sub-bass beat detector drives **Retro Amp's 28-band LED meter**, **MacBook Notch Dynamic Island waveform**, and **Moving Neon Edge Lights (`Beat Pulse`)** straight from live audio.
-- **🔊 Psychoacoustic Harmonic Bass Exciter + 120 Hz Sub-Bass Anchor:** Keeps sub-bass centered while synthesizing warm 2nd/3rd harmonics (`95–260 Hz`) so MacBook built-in speakers and earbuds sound noticeably deeper without woofer rattle.
-- **🛡️ 2ms Lookahead RMS Limiter + Auto-Loudness Leveling:** Transparent peak protection even at `+12 dB` EQ, plus optional `-14 dBFS` noise-gated loudness normalization across quiet and loud tracks.
-- **🎧 Automatic Per-Device Audio Profiles:** Reads connected hardware (`AirPods`, `Headphones`, `MacBook Speakers` + 3.5mm jack detection) and auto-restores your preferred Spatial + EQ curve every time you switch outputs.
-- **🌧️ 10-Layer Soothing Procedural Ambient Sound Mixer:** Zero-asset offline stereo synthesizer lets you mix **Rain on Glass, Vinyl Crackle, Fireplace, Brown Noise, Pink Noise, Lo-Fi Café, Ocean Waves, Night Wind, Distant Thunder, and Night Crickets** — with **6 quick recipes** and instant **1-click Ambient Off** controls in the top bar, Menu Bar popover, and macOS menus.
+- **🛡️ Smart Per-App Audio Isolation (`Exclude Calls` / `Music Apps Only` / `All System Audio`):** Automatically excludes **Zoom, FaceTime, Discord, Slack, Microsoft Teams, Webex, WhatsApp, and Telegram** by default so your spatial audio, EQ, or bass boost never distorts calls — or switch to strict *Music Apps Only* isolation in one click.
+- **🎧 Real AirPods 3D Head-Tracking (`100 Hz` CoreMotion):** Reads live yaw and pitch orientation directly from AirPods Pro / Max / 3 / 4 via `CMHeadphoneMotionManager` to anchor the 3D soundstage to your MacBook screen as you turn your head, complete with a **1-click Center** button.
+- **🎯 26-Model Harman Target AutoEQ Headphone Calibration:** Automatically matches your connected hardware (**AirPods Pro 1/2, AirPods Max, AirPods 3/4, MacBook Pro/Air Speakers, Sony WH/WF-1000XM4/XM5, Bose QC45/Ultra, Sennheiser HD600/650/Momentum 4, ATH-M50x, DT770/990, Beats Studio Pro, Nothing Ear, Galaxy Buds, Marshall** and more) and blends Harman calibration non-destructively over your personal EQ curve.
+- **📊 Live 10-Band Biquad EQ (`60 Hz – 16 kHz`) + Real-Time `vDSP` FFT Frequency Curve:** 10 zero-allocation Audio EQ Cookbook biquads (`-12 dB` to `+12 dB`, 8 studio presets) visualized live on an interactive canvas showing a **28-band real-time `vDSP` FFT spectrum** gliding behind your smooth combined `(User EQ + AutoEQ)` curve — also controllable from Retro Amp's 10 vertical sliders.
+- **⚡ 3-Band Linkwitz-Riley Mastering Dynamics Compressor:** Splits live audio across `<180 Hz` sub-bass, `180–3.2 kHz` vocals/mids, and `>3.2 kHz` crisp air to add studio clarity, glue, and punch without squashing vocals or pumping.
+- **🎤 Zero-Phase Mid/Side Vocal Matrix (`Karaoke` / `Vocal Focus` / `Night Guard`):**
+  - **Karaoke:** Complementary 2-pole center vocal attenuation (`220 Hz – 5.5 kHz`) that strips lead vocals cleanly while keeping 100% of the sub-bass and stereo instrumentation intact.
+  - **Vocal Focus:** Lifts speech & vocals cleanly forward for podcasts, acoustics, and late-night lyrics sessions.
+  - **Night Guard:** Gently rolls off deep `<75 Hz` floor-shaking rumble for late-night speaker listening without losing warmth.
+- **⏩ Viral Tape Speed & Pitch Deck (`Slowed + Reverb 0.84×`, `Sped Up 1.14×`, `Nightcore 1.22×`, `Deep Slow 0.76×`):**
+  - **Local FLAC/MP3:** True `AVAudioEngine` + `AVAudioUnitVarispeed` + cathedral reverb.
+  - **YouTube Music / SoundCloud / Browser:** Live native `preservesPitch = false; playbackRate` speed + pitch shift synced with Core Audio cathedral reverb.
+  - **Spotify & Apple Music:** Zero-allocation **Dual-Head Hann-Windowed Fractional-Delay Pitch Shifter** + lush cathedral hall inside Repi's Core Audio DSP chain.
+- **🔊 Psychoacoustic Harmonic Bass Exciter + 120 Hz Sub-Bass Anchor + 2ms Lookahead Limiter:** Synthesizes warm 2nd/3rd harmonics (`95–260 Hz`) so MacBook built-in speakers and earbuds hit noticeably deeper without woofer rattle, protected by a transparent 2ms lookahead RMS limiter and optional `-14 dBFS` Auto-Loudness Leveling.
+- **🔄 Automatic Per-Device Audio Profiles:** Detects output switches (**AirPods**, **Headphones**, **MacBook Speakers** + 3.5mm jack) and instantly restores your saved Spatial + AutoEQ + 10-Band EQ curve per device.
+- **🌧️ 10-Layer Soothing Procedural Ambient Sound Mixer:** Zero-asset offline stereo synthesizer (*Rain on Glass, Vinyl Crackle, Fireplace, Brown Noise, Pink Noise, Lo-Fi Café, Ocean Waves, Night Wind, Distant Thunder, Night Crickets*) with 6 quick recipes and instant **1-click Ambient Off** controls everywhere.
 
 ### 8 Spatial Audio HRTF Presets (Works on Any Headphones or MacBook Speakers)
 
