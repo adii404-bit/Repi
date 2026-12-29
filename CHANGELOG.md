@@ -1,5 +1,21 @@
 # Changelog
 
+## v1.6.0 — 2026-12-29
+- **Native Tahoe Liquid Glass Overhaul**:
+  - **Streamlined Dead-Center Top Chrome (`⌘K`):** Clean 4-pill top bar (`Source`, dead-center `Stages ⌘K`, `Audio`, and `Controls` Control Center) that softly auto-hides while music plays.
+  - **Liquid Glass Stages Gallery (`⌘K`):** Native macOS 26 `NSGlassEffectView` sheet with a continuous 3-page horizontal gliding deck (**Stages · Horizon · Vibes**), unrolling Spotlight-style search pill, spring hover animations, and a centered **Clean Reset** vibe card.
+  - **Borderless Liquid Glass Menu Bar Hub:** Native `headphones` menu bar icon opening a crisp rounded Tahoe Liquid Glass Control Center with a 3-pill selector strip and hover-reactive controls.
+  - **Authentic macOS Lock Screen Clock:** Genuine frosted Liquid Glass numerals wired into **Cinema Poster** (`⌘5`) and **Kinetic** (`⌘6`).
+- **Apple-Grade Hardware & Micro-Interaction Craft**:
+  - **Dynamic Island Notch Pill Upgrades:** Concave inverted top-corner bezel fillets that melt smoothly into the MacBook notch, two-finger trackpad scroll-to-volume with inline `%` HUD, and clean borderless OLED edges.
+  - **Force Touch Trackpad Haptics & Expanding Scrubbers:** Tactile `NSHapticFeedbackManager` detents across play/pause, stage commits, 0 dB EQ center snaps, volume bounds, and scrubbing — paired with Apple Music–style scrubbers (`3.5pt → 7pt` hover/drag expansion with glowing thumb).
+  - **Physical Track-Change Transitions:** Vinyl tonearm lift/re-drop with LP sleeve tuck, holographic CD tuck-and-eject on song swaps, and smooth Poster artwork settle.
+  - **Astrophotography Constellation Mode (`⌘7`) & Curved Edge Lights:** 132-star multi-magnitude deep-field starfield with multi-layered optical diffraction-spike stars, plus high-resolution curved Dynamic Island Edge Light contours (with clean flat Full Screen perimeters).
+  - **10-Second Liquid Glass Setup Sheet & Fixed-Height Gliding Audio Studio:** 2-step first-run onboarding (*Source → Stage*), plus glitch-free 120Hz horizontal gliding across **Spatial · EQ · Speed · Ambient**.
+- **Core Audio & Security Hardening**:
+  - **Zero-Allocation Real-Time Audio IOProc Fix:** Eliminated per-sample allocations and blocking locks inside the Core Audio callback with clock/drift sync (`kAudioAggregateDeviceClockDeviceKey` + max-quality drift compensation) and phase-pure bypass when Audio FX are off — preventing distortion in other apps.
+  - **Cryptographic Ed25519 Offline License Verification & Local Bridge Hardening:** Offline Curve25519 signature verification via `CryptoKit`, strict extension-only CORS on the localhost browser bridge, and public `https://`-only artwork URL validation.
+
 ## v1.5.0 — 2026-12-27
 - **Pro Core Audio Engine Upgrade (Zero-Driver Real-Time macOS DSP)**:
   - **Smart Per-App Audio Isolation (`Exclude Calls` / `Music Apps Only` / `All System Audio`):** Automatically excludes Zoom, FaceTime, Discord, Slack, Microsoft Teams, Webex, WhatsApp, and Telegram by default so voice and video calls remain untouched, or lets you lock processing strictly to Music Apps Only.
