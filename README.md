@@ -9,11 +9,11 @@
 <br />
 
 <p>
-  <a href="https://repi-app.pages.dev">
-    <img src="https://img.shields.io/badge/Get%20Repi%20for%20Mac-%245.99%20%2F%20%E2%82%B9499%20One--Time-FF5C5C?style=for-the-badge&logo=apple&logoColor=white" alt="Get Repi for Mac" />
+  <a href="https://repi-app.pages.dev/downloads/Repi-macOS.zip">
+    <img src="https://img.shields.io/badge/Download%20Free-3--Day%20Trial%20(No%20Card)-FF5C5C?style=for-the-badge&logo=apple&logoColor=white" alt="Download Free 3-Day Trial for Mac" />
   </a>
-  <a href="https://repi-app.pages.dev#audio-engine">
-    <img src="https://img.shields.io/badge/Explore%20Audio%20Engine-repi--app.pages.dev-18181B?style=for-the-badge" alt="Explore Audio Engine" />
+  <a href="https://repi-app.pages.dev/?buy=1">
+    <img src="https://img.shields.io/badge/Make%20Repi%20Yours%20Forever-%245.99%20%2F%20%E2%82%B9499-18181B?style=for-the-badge" alt="Make Repi Yours Forever" />
   </a>
 </p>
 
@@ -22,7 +22,7 @@
   <img src="https://img.shields.io/badge/Apple%20Silicon-M1%20%7C%20M2%20%7C%20M3%20%7C%20M4-0A0A0E?style=flat-square" alt="Apple Silicon" />
   <img src="https://img.shields.io/badge/DSP-Zero--Driver%20Core%20Audio%20%2B%20vDSP%20FFT-8B5CF6?style=flat-square" alt="Core Audio DSP" />
   <img src="https://img.shields.io/badge/Calibration-26%20Harman%20AutoEQ%20%2B%20AirPods%203D-3B82F6?style=flat-square" alt="AutoEQ & AirPods 3D" />
-  <img src="https://img.shields.io/badge/License-One--Time%20%C2%B7%20No%20Subscription-10B981?style=flat-square" alt="One-Time License" />
+  <img src="https://img.shields.io/badge/Trial-3--Day%20Free%20Trial%20%C2%B7%20No%20Subscription-10B981?style=flat-square" alt="3-Day Free Trial" />
 </p>
 
 <br />
@@ -41,7 +41,8 @@
 
 **Repi** is a pure native Swift/SwiftUI **real-time Core Audio studio & visual music companion** for macOS. Instead of forcing you to install virtual kernel audio drivers or switch streaming services, Repi taps directly into whatever you already listen to — **Apple Music, Spotify, YouTube Music, SoundCloud, Tidal, and local FLAC/MP3/WAV files** — upgrading both how every track **sounds** and how your Mac **looks**.
 
-- **Native Tahoe Liquid Glass Craft (New in v1.6.0)** — genuine `NSGlassEffectView` **Stages Gallery (`⌘K`)** with gliding `Stages · Horizon · Vibes` tabs and unrolling search, borderless Liquid Glass Menu Bar hub, authentic macOS Lock Screen clock, concave-filleted Dynamic Island Notch Pill with two-finger scroll-to-volume, Force Touch trackpad haptics, expanding Apple Music–style scrubbers, physical Vinyl/CD track-change transitions, astrophotography Constellation starfield, and zero-allocation Core Audio IOProc stability
+- **3-Day Free Trial (New in v1.6.1)** — download and try every Tahoe Liquid Glass stage, Dynamic Island Notch Pill, curved Edge Lights, and zero-driver Core Audio Studio feature free for **3 full days (no credit card required)**, then make Repi yours forever for a single one-time payment (**$5.99 / ₹499** for up to 2 Macs, free lifetime updates)
+- **Native Tahoe Liquid Glass Craft (v1.6.0)** — genuine `NSGlassEffectView` **Stages Gallery (`⌘K`)** with gliding `Stages · Horizon · Vibes` tabs and unrolling search, borderless Liquid Glass Menu Bar hub, authentic macOS Lock Screen clock, concave-filleted Dynamic Island Notch Pill with two-finger scroll-to-volume, Force Touch trackpad haptics, expanding Apple Music–style scrubbers, physical Vinyl/CD track-change transitions, astrophotography Constellation starfield, and zero-allocation Core Audio IOProc stability
 - **Pro Zero-Driver Core Audio Studio** — native macOS 15+ Core Audio Process Taps with **Smart Per-App Call Isolation** (auto-excludes Zoom, FaceTime, Discord, Slack & Teams), **8 HRTF Spatial Modes**, **100 Hz Real AirPods 3D Head-Tracking**, **26-Model Harman Target AutoEQ**, **Live 10-Band Biquad EQ + Real-Time `vDSP` FFT Frequency Curve**, **3-Band Linkwitz-Riley Mastering Dynamics**, **Zero-Phase Mid/Side Karaoke / Vocal Focus / Night Guard**, **Viral Slowed + Reverb / Sped Up / Nightcore Pitch Deck**, and **Per-Device AirPods/Speaker Auto-Profiles**
 - **10-Layer Soothing Procedural Ambient Sound Mixer** — zero-asset offline stereo synthesizer (*Rain on Glass, Vinyl Crackle, Fireplace, Brown Noise, Pink Noise, Lo-Fi Café, Ocean Waves, Night Wind, Distant Thunder, Night Crickets*) with 6 recipes and 1-click Off
 - **32+ Native Liquid Glass & Animated Visual Stages + 13 One-Click Vibe Presets** — Horizon Studio (22 Worlds), Liquid Glass Window Mode, Studio Vinyl, Word-Synced Lyrics (with offline Romanize & English Translate), Live MacBook Notch Lyrics & Menu Bar Ticker, and 1080p Force YouTube Music Video backdrops

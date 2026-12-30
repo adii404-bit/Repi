@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.6.1 — 2026-12-30
+- **3-Day Free Trial (No Credit Card Required)**:
+  - Download Repi directly from [repi-app.pages.dev](https://repi-app.pages.dev) and try all 32+ Tahoe Liquid Glass stages, Dynamic Island Notch Pill, curved Edge Lights, 10-layer Ambient Mixer, and zero-driver Core Audio Studio free for 72 hours.
+  - **In-App Upgrade Experience:** Subtle Liquid Glass trial countdown pill in the top bar and Menu Bar Hub (`Make Repi yours forever · Get Repi`) with 1-click lifetime unlock and instant key activation.
+  - **Tamper-Resistant Hardware Licensing:** Server-authoritative Cloudflare D1 trial ledger with offline Ed25519 signature verification, Keychain-backed anti-rollback high-water-mark clock protection, and full background surface locking on expiry.
+
 ## v1.6.0 — 2026-12-29
 - **Native Tahoe Liquid Glass Overhaul**:
   - **Streamlined Dead-Center Top Chrome (`⌘K`):** Clean 4-pill top bar (`Source`, dead-center `Stages ⌘K`, `Audio`, and `Controls` Control Center) that softly auto-hides while music plays.
