@@ -35,6 +35,13 @@
 
 </div>
 
+### Install via Homebrew (macOS 15+ Apple Silicon · 3-Day Free Trial)
+
+```bash
+brew tap adii404-bit/repi https://github.com/adii404-bit/Repi.git
+brew install --cask adii404-bit/repi/repi
+```
+
 ---
 
 ## What is Repi?
@@ -393,6 +400,13 @@ Run Repi purely from the Menu Bar (hidden from the Dock when closed, with option
 </a>
 
 </div>
+
+### Install via Homebrew (macOS 15+ Apple Silicon · 3-Day Free Trial)
+
+```bash
+brew tap adii404-bit/repi https://github.com/adii404-bit/Repi.git
+brew install --cask adii404-bit/repi/repi
+```
 
 ---
 
